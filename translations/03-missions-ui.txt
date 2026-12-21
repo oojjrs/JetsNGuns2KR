@@ -1,0 +1,934 @@
+[end]
+name_other/hotdog = 방랑 소시지
+quickinfo_other/hotdog =  거래할 수 있습니다.
+[text = desc_other/hotdog]
+방랑 소시지 사의 제품 중 가장 흔하고 잘 팔리는 패스트푸드입니다. 역겹고 위험하다는 게 세간의 평입니다.
+속에 든 방랑 고기™는 초공간 엔진에서 나온 폐기물을 정밀한 분자 조작으로 재활용한 물질입니다.
+빵은 방탄이고 소스는 없습니다.
+[end]
+name_other/robofish = 로봇 물고기
+quickinfo_other/robofish = 전자 애완동물입니다. 거래할 수 있습니다.
+[text = desc_other/robofish]
+품질도 쓰임새도 의심스러운 전자 장난감입니다. 멀뚱멀뚱 쳐다봅니다.
+[end]
+name_other/fanart_1 = 예술 작품
+quickinfo_other/fanart_1 = 값진 예술 작품입니다. 거래할 수 있습니다.\n\n\3팬 아트 제공\nMateusz Wiśniewski
+[text = desc_other/fanart_1]
+거블릭스 벌브트론 경의 영상 평론 중에서:\n
+\0"쿼드로홀로그래피 시대 말기, 어느 무명 작가가 남긴 이 걸작은
+불멸의 악에 맞서는 덧없는 생명의 모습을 대담한 대비로 그려 냈습니다. 한 인간이 기계에 맞서는
+영원하고도 영웅적인 투쟁이지요. 어... 저 기계는 세탁기로군요..."
+[end]
+name_other/welcome = 이용 안내 카드
+quickinfo_other/welcome = 얼룩투성이에 상태도 영 좋지 않은 낡은 전단입니다. 수많은 손과 촉수, 그 밖의 팔다리를 거쳤나 봅니다.
+[text = desc_other/welcome]
+\1Jets'n'Guns 2 하이퍼 쇼핑\2에 오신 것을 환영합니다! 이용 요령:\n\n
+> 살 때와 팔 때 가격이 같으니 마음껏 시험해 보세요!\n
+> 돈은 남김없이 쓰세요. 약한 무기도 화력에 보탬이 됩니다.\n
+> \1DPS\2(초당 피해량)를 최대한 높이세요.\n
+> \1HP\2(내구도)는 함선의 '체력'입니다.\n
+> 화면 위쪽의 \1임무\2 버튼을 누르면 다음 임무를 시작합니다!
+[end]
+welcome_card_1 = 보유 자금
+welcome_card_2 = 보유 중인 물품
+welcome_card_3 = 상점에서 판매하는\n물품
+welcome_card_4 = 선택한 물품의 상세 정보
+welcome_card_5 = 함선에 장착한 무기와 장비
+name_other/xmas_voucher = 산타의 교환권
+quickinfo_other/xmas_voucher = 깜짝 선물!
+[text = desc_other/xmas_voucher]
+비밀 스테이지에서 선물 꾸러미를 충분히 모았습니다.
+\1크리스마스 대소동\2 특별 보상으로 산타의 무료 교환권을 드립니다! 보상을 받으세요!
+[end]
+//------------------------------------------------------------------------------
+// ITEM PARAMS
+item_duplicity = \6같은 물품이 이미 장착되어 있습니다!
+//damage
+param_dps = 초당 피해량: @val@bonus
+param_collision_dps = 충돌 시 초당 피해량: @val@bonus
+param_collision_dps_per_drone = 충돌 시 초당 피해량: @val@bonus \0(드론 한 대당)
+param_damage = 피해량: @val@bonus
+param_bomb_damage = 폭탄 피해량: @val@bonus
+param_damage_from_total_dps = 위력: 총 DPS의 \1@val\0 %\n피해량: \1@total_dps_percent
+param_damage_from_bomb_damage = 피해량: \1@bomb_damage_percent\n\0위력: 폭탄 피해량의 \1@val\0%
+param_drone_collision_damage_bonus = 드론 충돌 피해량: @sig_val \0%
+param_hp_percent = 내구도: @sig_val \0%
+param_arcaball_count = 공 개수: @val
+//factors
+param_damage_factor = 무기 피해량: @sig_val \0%
+param_hero_damage_factor = 무기 피해량: @val \0%
+param_heat_factor = 무기 발열량: @neg_sig_val \0%
+param_fire_rate_factor = 무기 연사 속도: @sig_val \0%
+param_life_time_factor = 무기 발사체 지속 시간: @sig_val \0%
+param_heat_to_damage_factor = 열의 @val\0%만큼 위력 증가
+param_panic_attack_factor = 위력: @sig_val \0%
+param_speed = 속도: @val
+param_probability = 확률: @val\0%
+param_ignition_probability = 점화 확률: @val\0%
+param_chance_to_drop = 드롭 확률: @val@bonus \0%
+param_stream_angle_random = 무작위 발사 각도: @val \0도
+param_anarchon_scatter = 분산 각도: \1+/- 45 \0도
+param_gem_vampirion_power = 적중 시 내구도: \1+%vampirion_heal\0
+param_criterion_factor = 첫 타격 위력 증가: @val \0%
+param_angler_mangler_factor = 최대 피해량 증가: @sig_val \0% //Angler Mangler: Max @sig_val \0%
+param_rotary_cage_range = 회전 각도: \10 - @val
+//elements
+param_is_fire = \6화염 피해
+param_is_lightning = \6전기 피해
+param_is_acid = \8산성 피해
+param_feature_chaining = \6연쇄 번개
+param_no_weapon_for_gem = \4- //Weapon not found
+//param_burn_dps_bonus = Burn DPS: \1@weapon_dps_percent \n\0(\1@val\0% of weapon DPS) //zvyseni global burnu jako % ze sily zbrane (viz furnator)
+//param_burn_dps_bonus = Burn: \1@weapon_dps_percent \0(\1@val\0% of weapon DPS) //zvyseni global burnu jako % ze sily zbrane (viz furnator)
+param_burn_dps_bonus = 화상 DPS: \1@weapon_dps_percent \n\0(무기 DPS의 \1@val\0%) //zvyseni global burnu jako % ze sily zbrane (viz furnator)
+param_chance_to_burn = 화상 확률: @val@bonus \0%
+param_chance_to_burn_bonus = 화상 확률: @sig_val \0%
+param_acid_dps_bonus = 산성 DPS: \1@weapon_dps_percent \n\0(무기 DPS의 \1@val\0%)
+param_chance_to_acid = 부식 확률: @val@bonus \0%
+param_chance_to_acid_bonus = 부식 확률: @sig_val \0%
+param_chance_to_lightninig = 낙뢰 확률: @val@bonus \0%
+param_chance_to_lightninig_bonus = 낙뢰 확률: @sig_val \0%
+param_chance_to_wave = 파동 발생 확률: @val@bonus \0%
+param_chance_to_wave_bonus = 파동 발생 확률: @sig_val \0%
+//weapons
+param_fire_rate = 발사 속도: @val@bonus \0발/초
+param_heat_per_sec = 발열량: @val@bonus \0/초
+param_batch_size = 한 번에 발사하는 탄 수: @val@bonus
+param_reload_delay = 재장전 대기: @val@bonus \0초
+param_bomb_count = 과충전 폭탄 수: @val
+param_missile_count = 표적당 미사일 수: @val
+//hp & recovery
+param_hp_factor = 내구도: @sig_val \0%
+param_hp_recharge = 선체 수리: @sig_val \0HP/초
+param_hero_cooling_factor = 냉각량: @sig_val \0%
+param_hero_heat_factor = 발열량: @neg_sig_val \0%
+param_mana_recharge = 반물질 회복: @sig_val \0/초
+param_max_burning_heat = 연소열: @sig_val
+param_duration = 지속 시간: @val 초
+param_mana = 반물질 소모량: @val
+//shield
+param_shield_max = 보호막 내구도: @val \0HP
+param_shield_recharge = 보호막 충전: @sig_val \0HP/초
+param_shield_delay = 재충전 대기: @val \0초
+//misc
+param_hero_resistance = 피해 저항: @val\0%
+param_mine_count = 기뢰 수: @val
+param_drone_count = 드론 수: @val
+[text = param_gem/pyro_damage]
+탄환당 화염 피해 @val \1/초\0
+[end]
+//------------------------------------------------------------------------------
+// ITEM SET PARAMS
+param_set_xmas = \8\n크리스마스 세트: 함선 앞에 순록 썰매가 나타납니다.
+param_set_kaiser = \8\n카이저 세트: 대형 포탑을 추가합니다.
+//------------------------------------------------------------------------------
+//===== Shop Menu =====
+shop_label_price = 가격
+shop_label_item_descripion = \3상세 정보
+shop_tv_no_data = 물품을 선택하세요...
+shop_panel_label_cargo = 화물칸
+shop_panel_label_cash = 크레딧
+shop_panel_label_pilot = 조종사
+shop_panel_label_shop = 우주 상점
+shop_item_level = 레벨
+shop_loadout = 장비 구성
+shop_loadout_missing = 미보유
+shop_summary_hp = HP
+//shop_summary_shield = Shield
+shop_summary_heat = 열
+shop_summary_total_dps = DPS
+shop_summary_acid_dps = 산성
+shop_summary_burn_dps = 화상
+shop_mission_briefing_caption = 임무 브리핑
+shop_mission_level_data_caption = 스테이지 정보
+shop_mission_level_data_no_data = 정보 없음
+shop_planet_finish_count = 승리
+shop_planet_secrets = 비밀
+shop_planet_completed = 완료
+shop_divider_weapon = \3무기
+shop_divider_bomb = \3폭탄
+shop_divider_MISSILE = \3미사일
+shop_divider_equipment = \3장비
+shop_divider_device = \3장치
+shop_divider_gem = \3G.E.M.
+shop_divider_other = \3기타
+//Big ship slots
+slot_front_guns = 전방 무기
+slot_rear_gun = 후방 무기
+slot_equipmen = 장비
+slot_missiles = 미사일
+slot_bombs = 폭탄
+slot_primary_device = 주 장치
+slot_secondary_device = 보조 장치
+shop_no_offer = 판매 물품 없음
+menu_customize_ship_title
+//Ship params - slider caption
+ship_param_body = 기체
+ship_param_nose = 기수
+ship_param_side = 측면
+ship_param_side_position = 측면 위치
+ship_param_engine = 엔진 화염
+ship_param_wings = 날개
+ship_param_rudder = 방향타
+ship_param_camouflage = 위장 무늬
+//Hero stats
+hero_stat_player_name = 조종사
+hero_stat_player_name_P2 = 조종사
+hero_stat_user_name = 사용자
+hero_stat_difficulty = 난이도
+hero_stats_last_level = 마지막 스테이지
+hero_stat_stage = 단계
+hero_stat_score = 점수
+hero_stat_play_time = 플레이 시간
+hero_stat_death_count = 사망 횟수
+hero_stat_levels_finished = 완료한 스테이지
+hero_stat_boss_kill_count = 처치한 보스
+hero_stat_enemy_kill_count = 처치한 적
+hero_stat_man_kill_count = 처치한 병력
+hero_stat_dmg_causing = 가한 피해
+hero_stat_dmg_absorbed = 흡수한 피해
+hero_stat_bonus_count = 보너스 획득
+hero_stat_fired_shots = 발사한 탄 수
+hero_stat_find_secret_count = 발견한 비밀
+hero_stat_find_hitchhiker_count = 히치하이커
+hero_stat_find_villain_count = 악당
+hero_profile_new_game = 새 게임
+hero_profile_mia = 작전 중 실종
+hero_profile_cheater = 치트 사용자!
+//Buttons
+button_buy = 구매
+button_drink = 마시기
+button_exit = 나가기
+button_sell = 판매
+button_upgrade = 강화 \-\u2724
+button_upgrade_symbol = \3\u2717\-
+button_downgrade = 단계 낮추기 \-\u2725
+button_downgrade_symbol = \3\u2716\-
+button_view = 살펴보기
+button_open = 열기
+button_restart = 다시 시작
+button_examine = 조사
+button_action_symbol = \3\u2716\-
+button_continue = 계속
+button_stay = 머무르기
+button_apply_loadout = 적용
+button_test_range = 시험장
+button_player_switch_1 = 플레이어 1
+button_player_switch_2 = 플레이어 2
+button_player_count_1 = 1인 플레이 //One Player
+button_player_count_2 = 2인 협동
+button_game_mode = 게임 모드
+button_mission = 임무
+button_shop = 상점
+button_profile = 프로필
+button_options = 설정
+button_end_campaign = 나가기
+button_continue_game = 이어하기
+button_new_game = 게임 시작
+button_choose_profile = 플레이어 //CHANGE PLAYER
+button_quit_game = 게임 종료
+button_mods = 모드
+button_credits = 제작진
+button_start_level = 출격!
+button_web_page = 의견 보내기
+button_leaderboards = 순위표
+button_player_count = 플레이어 수
+button_close = 닫기
+button_back = 뒤로
+button_next = 다음
+button_reset = 초기화
+button_new_profile_create = 생성
+button_leaderboard_standard_1P = 일반 1인
+button_leaderboard_standard_2P = 일반 2인
+button_leaderboard_hardcore_1P = 하드코어 1인
+button_leaderboard_hardcore_2P = 하드코어 2인
+//custom item button
+button_get_reward = 보상 받기
+button_use_item = 사용
+button_hack_item = 해킹
+//OPTIONS
+options_tab_audio_video = 영상·음향
+options_tab_game = 게임
+options_tab_controls = 조작
+options_music_volume = 음악 음량
+options_sfx_volume = 효과음 음량
+options_sound_panning = 효과음 좌우 분리
+options_sound_panning_off = 끄기
+options_sound_panning_low = 약하게
+options_sound_panning_normal = 보통
+options_mouse_sensitivity = 감도
+options_fullscreen = 전체 화면
+options_vsync = 수직 동기화
+options_warnings = 경고 문구
+options_hud_mode = HUD 표시
+options_hud_mode_both = 둘 다
+options_hud_mode_big = 대형만
+options_hud_mode_mini = 소형만
+options_hud_mode_none = 끄기
+options_hero_colisoid = 함선 윤곽선
+options_max_fps = 최대 FPS
+options_max_fps_unlimited = 무제한
+options_font_size = 글자 크기
+options_font_size_big = 크게
+options_font_size_small = 작게
+options_value_on = 켜기
+options_value_off = 끄기
+options_keyboard_profile = 키보드
+options_gamepad_profile = 게임패드
+options_mouse_profile = 마우스
+options_player_controls_1 = 컨트롤러 1
+options_player_controls_2 = 컨트롤러 2
+options_current_controller = 조작 장치
+options_controller_keyboard = 키보드
+options_controller_gamepad = 게임패드
+options_controller_mouse = 마우스
+options_lod = 그래픽 세부 수준
+options_lod_low = 낮음
+options_lod_medium = 중간
+options_lod_high = 높음
+options_lod_full = 최고
+options_quake = 화면 흔들림
+options_quake_off = 끄기
+options_quake_low = 약하게
+options_quake_normal = 보통
+controls_up = 위
+controls_down = 아래
+controls_left = 왼쪽
+controls_right = 오른쪽
+controls_fire = 발사
+controls_bomb = 폭탄
+controls_device_1 = 장치 1
+controls_device_2 = 장치 2
+controls_press_wanted_key = 지정할 키를 누르세요
+controls_press_wanted_button = 지정할 버튼을 누르세요
+controls_controller_unplugged = 컨트롤러 연결이 끊겼습니다!
+game_menu_start_level = 스테이지 시작
+game_menu_shop = 상점
+game_menu_stats = 조종사 기록
+game_menu_options = 설정
+game_menu_end_campaign = 캠페인 나가기
+game_menu_resume_level = 계속
+game_menu_restart_level = 다시 시작
+game_menu_end_mission = 임무 중단
+game_menu_button_yes = 예
+game_menu_button_no = 아니요
+game_menu_customize_ship = 함선 꾸미기
+//Mission completed stats
+mission_stat_title = 임무 완료
+mission_stat_title_mia = \9작전 중 실종
+mission_stat_medals = 훈장
+mission_stat_top_score = 최고 점수
+mission_stat_score = 점수
+mission_stat_villains = 획득 현상금
+mission_stat_no_bounty = 면허 없음
+mission_stat_toxico = 톡시코 지급액
+mission_stat_no_toxico = 미장착
+mission_stat_zogon = 조곤 보험금
+mission_stat_no_zogon = 미사용
+mission_stat_profit = 수익
+mission_stat_air_enemy_kill = 공중의 적 처치
+mission_stat_ground_enemy_kill = 지상의 적 처치
+mission_stat_man_kill = 병력 처치
+mission_stat_damage_caused = 가한 피해
+mission_stat_damage_absorbed = 흡수한 피해
+mission_stat_building_kill = 건물 파괴
+mission_stat_secrets = 발견한 비밀
+mission_stat_bonuses = 획득한 보너스
+mission_stat_shots_fired = 발사한 탄 수
+[text = yes_no_end_mision]
+\1진행 중인 임무를\n
+중단하시겠습니까?
+[end]
+[text = yes_no_end_campaign]
+\1진행 중인 캠페인을\n
+종료하시겠습니까?
+[end]
+[text = yes_no_finish_campaign]
+\1다음 난이도로
+\n
+올라가 \3계속\1하시겠습니까?\n
+현재 난이도에 \3머무르기\1도 가능합니다.
+[end]
+[text = yes_no_quit_game]
+\1게임을\n
+종료하시겠습니까?
+[end]
+[text = yes_no_delete_profile]
+\1이 프로필을\n
+삭제하시겠습니까?
+[end]
+[text = yes_no_reset_hero_profiles]
+\1이 프로필을\n
+처음부터 다시 시작하시겠습니까?
+[end]
+[text = mia_panel_desc_P1]
+\2오랜 세월 용감히 싸워 온 조종사 \1|player_name_1| \2전사.\n\n
+그 영웅적인 활약을 기리며 이 프로필을 남겨 둘 수 있습니다.\n\n
+이름과 설정만 그대로 두고
+나머지 기록을 지워 처음부터 다시 시작할 수도 있습니다.
+[end]
+[text = mia_panel_desc_P2]
+\2오랜 세월 용감히 싸워 온 조종사 \1|player_name_1| \2및 \1|player_name_2| \2전사.\n\n
+두 사람의 영웅적인 활약을 기리며 이 프로필을 남겨 둘 수 있습니다.\n\n
+이름과 설정만 그대로 두고
+나머지 기록을 지워 처음부터 다시 시작할 수도 있습니다.
+[end]
+//TV texts
+tv_dps = DPS
+tv_test_range = 시작을 누르면 시험장으로 이동합니다
+empty_gem/slo(empty)
+param_box_tag_selected = 선택됨
+param_box_tag_combine = 결합
+//==== Main menu =====
+main_menu_created_by = \3제작
+main_menu_player = 조종사
+main_menu_players = 조종사
+hint_main_continue = \3지난 게임을 이어서 합니다
+hint_main_new_game = \3새 게임을 시작합니다
+hint_main_new_game_disabled = \6선택한 조종사 프로필이 없습니다
+hint_main_choose_profile = \3조종사 프로필을 선택합니다
+hint_main_options = \3게임 설정을 엽니다
+hint_main_quit = \3게임을 종료합니다
+hint_main_credits = \3제작진을 봅니다
+hint_main_mods = \6현재 모드를 사용할 수 없습니다
+hint_main_back = \3메인 메뉴로 돌아갑니다
+hint_main_select_full_profile = |key_select| \3선택, |key_delete| \3삭제
+hint_main_select_empty_profile = |key_select| \3선택
+hint_main_web_page_steam = \3Steam 오버레이에서 게임 커뮤니티 허브의 토론 게시판을 엽니다
+hint_main_web_page_normal = \3웹 브라우저에서 Rake in Grass 고객 지원 페이지를 엽니다
+hint_main_leaderboards = \3순위표를 엽니다
+//Screens
+mission_failed = 임무 실패
+press_esc_to_return_to_shop = |key_esc| 키를 누르면 상점으로 돌아갑니다
+press_esc_to_continue = |key_esc| 키를 눌러 계속하세요...
+press_any_key_to_continue = 아무 키나 눌러 계속하세요...
+//Credits
+credits_0 = \1Jets'n'Guns 2
+credits_1 = \3Rake in Grass 제작
+credits_2 = \0그래픽 및 디자인
+credits_3 = \3František "Undead" Chmelař
+credits_4 = \0프로그래밍 및 특수 효과
+credits_5 = \3Jiří "JP" Procházka
+credits_6 = \0음악
+credits_7 = \3Machinae Supremacy
+credits_8 = \0총괄 프로듀서
+credits_9 = \3Pavel "Tovy" Tovaryš
+credits_10 = \0추가 프로그래밍
+credits_11 = \3Štěpán "Stouie" Vondrák
+credits_12 = \0도움을 주신 분들
+credits_13 = \3Petr Tovaryš\nVítězslav "Prochy" Procházka\nJiří Petřík\nDavid "Daveman" Fibiger
+//end credits
+ec_1_job = 축하합니다
+ec_1_name = 승리했습니다!
+ec_2_job = Rake in Grass
+ec_2_name = 제공
+//ec_3_job =
+ec_3_name = JETS'N'GUNS 2
+ec_4_job = 그래픽 및 디자인
+ec_4_name = František "Undead" Chmelař
+ec_5_job = 프로그래밍 및 특수 효과
+ec_5_name = Jiří "JP" Procházka
+ec_6_job = 음악
+ec_6_name = Machinae Supremacy
+ec_7_job = 총괄 프로듀서
+ec_7_name = Pavel Tovaryš
+ec_8_job = 추가 프로그래밍
+ec_8_name = Štěpán "Stouie" Vondrák
+ec_9_job = 도움을 주신 분들
+ec_9_name = Petr Tovaryš\nVítězslav "Prochy" Procházka\nJiří Petřík\nDavid "Daveman" Fibiger
+//ec_10_job =
+ec_all = 그리고 테스트와 제안으로\n힘을 보태 주신 모든 분께 감사드립니다
+ec_thanks = 플레이해 주셔서 감사합니다!
+ec_esc = 'ESC' 키를 눌러 계속하세요
+//===== SHOP MENU =====
+hint_buy = \3구매: \1|item_name| \3가격 \1|item_price|
+hint_buy_and_install = \3구매: \1|item_name| \3빈 슬롯에 장착 \3(지불: \1|item_price|\4)
+hint_buy_and_replace = \3구매: \1|item_name| \3장착 중인 물품과 교체 \3(지불: \1|item_price|\4)
+hint_buy_to_occupied_slot = \3슬롯이 이미 차 있어 |item_name|\3 구매 불가
+hint_sell = \3판매: \1|item_name| \3가격 \1|item_price|
+hint_apply_loadout = \3이 장비 구성 적용
+hint_upgrade = \3강화: \1|item_name| \3→ 레벨 |item_up_level| \3(지불: \1|item_up_price|\4)
+hint_no_upgrade = \6이미 최고 레벨입니다
+hint_downgrade = \3단계 낮추기: \1|item_name| \3→ 레벨 |item_down_level| \3(환급: \1|item_down_price|\4)
+hint_no_downgrade = \6이미 최저 레벨입니다
+hint_sort_cargo = 화물칸 정렬 |key_sort|
+hint_toggle_gate = \3격납고 문 열기/닫기
+hint_cancel = \4선택 취소
+hint_hide_item_view = 아무 키나 눌러 닫기
+hint_install = \3장착: \1|item_name| \3→ 함선의 빈 슬롯
+hint_incompatible_slot = \6이 슬롯에 장착할 수 없음: \1|item_name|
+hint_incompatible_items = \6서로 호환되지 않아 교환할 수 없습니다
+hint_no_room = \6함선에 이 물품을 장착할 빈 슬롯이 없습니다
+hint_place_to_slot = |key_action| \1|item_name| \3슬롯에 배치
+hint_place_to_cargo = |key_action| \1|item_name| \3화물칸에 넣기
+hint_play_level = \3선택한 스테이지 시작
+hint_remove = \3장착 해제: \1|item_name| \3→ 화물칸
+hint_select = |key_select| 물품 선택, |key_select_ctrl| 빠른 판매
+hint_select_shop = |key_select| 물품 선택, |key_select_ctrl| 빠른 구매
+hint_swap = |key_action| 물품 맞바꾸기
+hint_too_expensive = \6|item_name|\9 구매 자금 부족 (|item_price|)
+hint_too_expensive_upgrade = \6강화 자금 부족 (|item_up_price|)
+hint_view = \4물품 살펴보기
+hint_use_item = \3사용: \1|item_name|
+hint_get_reward = \4보상 받기
+hint_hack_item = 해킹: \1|item_name|
+hint_examine = 조사: \1|item_name|
+hint_test_range = \3시험장으로 이동
+hint_switch_players = \3플레이어 프로필 전환
+hint_scroll_shop = \3상점 물품 목록 스크롤
+hint_scroll_cargo = \3화물칸 물품 목록 스크롤
+hint_top_button_1 = \3화면 전환: \1임무\3
+hint_top_button_2 = \3화면 전환: \1상점\3
+hint_top_button_3 = \3화면 전환: \1조종사 프로필\3
+hint_top_button_4 = \3메뉴 열기: \1설정\3
+hint_top_button_5 = \3캠페인을 종료하고 돌아가기: \1메인 메뉴
+//Shop hints
+hint_shop_tab_1 = \3탭 전환: \1무기·폭탄·미사일
+hint_shop_tab_2 = \3탭 전환: \1장치·G.E.M.
+hint_shop_tab_3 = \3탭 전환: \1장비
+hint_shop_tab_4 = \3탭 전환: \1기타
+/*
+hint_mouse_shop_select = \3\u2711 to \1select\3 item    Ctrl+\u2711 to \1buy to cargo\3    Shift+\u2711 to \1buy and install
+hint_gp_shop_select = \3\u2716 to \1select\3 item    \u2720+\u2716 to \1buy to cargo\3    \u2721+\u2716 to \1buy and install
+*/
+//Cursor texts
+cursor_text_incompatible_slot = 호환되지 않는 슬롯
+cursor_text_incompatible_swap = 호환되지 않는 물품
+cursor_text_too_expensive = 자금 부족
+cursor_text_no_free_slot = 빈 슬롯 없음
+cursor_text_max_upgrade = 최고 레벨
+cursor_text_min_downgrade = 최저 레벨
+cursor_text_full_slot = 슬롯이 가득 참
+cursor_text_no_room = 공간 부족 //auto install to ship has no free slot for this item
+//--- ATARIX ---
+atarix_main_menu_bottom_text = (C) 128.23.5 Fried Brains Ltd.
+atarix_main_menu_item_0 = 모탈 테트릭스
+atarix_main_menu_item_1 = \0- 비어 있음 -
+atarix_main_menu_item_2 = \0- 비어 있음 -
+atarix_hack_menu_item_0 = 수동 해킹 시작
+atarix_hack_menu_item_1 = 자동 해킹 (성공 확률 |hack_chance|%)
+atarix_hack_menu_item_2 = 취소
+atarix_hackerman_bottom_text = 같은 숫자가 두 개 이상일 때 행동 버튼을 누르세요.\n제한 시간 안에 암호를 전부 0으로 만들면\n잠금이 풀립니다.
+atarix_hackerman_connected = 잠금장치 연결됨...
+atarix_hackerman_hacking = 해킹 중...
+atarix_hackerman_timer = 자폭까지 남은 시간:
+//Tron
+atarix_tron_fail = 실패...
+atarix_tron_win = 잠금 해제!
+atarix_tron_connected = 잠금장치 연결됨...
+atarix_tron_time_to_fialure = 실패까지 남은 시간
+atarix_tron_time_out = 시간 초과!
+atarix_tron_hacking = 보안 취약 지점을 모두 공략하세요.
+atarix_tron_auto_hacking = 자동 해킹 중...
+//--- TETRIX ---
+tetrix_menu_item_0 = 새 게임
+tetrix_menu_item_1 = 나가기
+tetrix_score = 점수
+tetrix_combo_used = 사용함
+tetrix_brick_name_raiden = 레이더
+tetrix_brick_name_sub_zero = 서브-0
+tetrix_brick_name_scorpion = 스코르피오
+tetrix_brick_name_sonya = 조냐
+tetrix_brick_name_johny_cage = 조니 페이지
+tetrix_brick_name_liu_kang = 리우 창
+tetrix_brick_name_kano = 카노
+tetrix_brick_name_kung_lao = 쿵 파오
+tetrix_brick_name_sheeva = 시바
+tetrix_brick_name_baraka = 바카라
+tetrix_brick_name_mileena = 미리나
+tetrix_brick_name_sindel = 신델
+tetrix_brick_name_drax = 브랙스
+tetrix_brick_name_cyrax = 신택스
+tetrix_brick_name_sektor = 섹터
+tetrix_brick_name_goro = 고로로
+tetrix_brick_combo_raiden = 순간이동
+tetrix_brick_combo_sub_zero = 빙결
+tetrix_brick_combo_scorpion = 뒤집기
+tetrix_brick_combo_sonya = 공습
+tetrix_brick_combo_johny_cage = 그림자 발차기
+tetrix_brick_combo_liu_kang = 화염구
+tetrix_brick_combo_kano = 인간 포탄
+tetrix_brick_combo_kung_lao = 모자 던지기
+tetrix_brick_combo_sheeva = 내려찍기
+tetrix_brick_combo_baraka = 후려치기
+tetrix_brick_combo_mileena = 광란의 이빨
+tetrix_brick_combo_sindel = 음파
+tetrix_brick_combo_drax = 강타
+tetrix_brick_combo_cyrax = 에너지 그물
+tetrix_brick_combo_sektor = 폭발
+tetrix_brick_combo_goro = 지진
+tetrix_level = 레벨
+tetrix_next = 다음
+tetrix_game_over = 게임 오버
+tetrix_game_paused = 일시 정지
+tetrix_leaderboard = -= 명예의 전당 =-
+tetrix_downloading_leaderboad = 순위표를 불러올 수 없습니다
+//--- Remcon ---
+remcon_hacking = 해킹 중
+remcon_deactivated = 비활성화
+remcon_overload = 과부하
+remcon_weapons_down = 무기 정지
+//--- WARNINGS ---
+warning_warning = 경고
+warning_boss = 보스급 적 감지!
+warning_level_gigant = 알파 기간토르가 투입되었습니다!
+warning_level_impact = 충돌까지...
+warning_level_3 = 3
+warning_level_2 = 2
+warning_level_1 = 1
+//--- BOSS names ---
+boss_name_roxtedy = RX-TDY - 폭격기
+boss_name_bebob = B-BOB - 전투기
+boss_name_megatank = KONG 25 - 파괴 전차
+boss_name_necro_titan = 네크로드로이드 타이탄
+boss_name_techno_kraken = 테크노 크라켄
+boss_name_big_head = 기간토르의 머리
+boss_name_big_boot_left = 기간토르의 왼쪽 장화
+boss_name_big_boot_right = 기간토르의 오른쪽 장화
+boss_name_queen_egg = 곤충 여왕 - 알
+boss_name_queen_worm = 곤충 여왕 - 라르바 모르투스
+boss_name_queen = 곤충 여왕
+boss_name_bc_box_set = 천장의 상자들
+boss_name_bc_beer_line = 예비 맥주통
+boss_name_bc_core = 맥주 코어
+boss_name_bc_front = 맥주 전차
+boss_name_retro_1 = 구조체 (1/3단계)
+boss_name_retro_2 = 구조체 (2/3단계)
+boss_name_retro_3 = 구조체 (3/3단계)
+boss_name_ms_F1_E = 전함 - 선수 무기고 (1/6)
+boss_name_ms_F1_S = 전함 - 상부 포대 (2/6)
+boss_name_ms_F1_W = 전함 - 엔진 (3/6)
+boss_name_ms_F1_N = 전함 - 하부 무기고 (4/6)
+boss_name_ms_F2 = 전함 - 내부 코어 (5/6)
+boss_name_ms_final_body = 전함 잔해 - 조종실
+boss_name_ms_final_cabin = 전함 잔해 - 선체
+beer_core_fulite =
+//You will be intoxicated! Resistance is futile!
+//------------------------------------------------------------------------------
+// LEVELS
+// ---- tutorial ----
+level_name_tutorial = 훈련
+loc_1_tutorial = 스타 시티 17
+loc_2_tutorial = 보안 구역
+loc_3_tutorial = 입문 훈련
+[text = level_desc_tutorial]
+무기 사용법을 익힙니다...
+[end]
+// ---- scity ----
+level_name_scity = 스타 시티 17
+loc_1_scity = 스타 시티 17
+loc_2_scity = 알파 지구
+loc_3_scity = 78391-F 구역
+[text = level_desc_scity]
+\2은하계가 위험합니다! \1네크로드로이드 생성기\2라는 강력한 외계 기술이
+악명 높은 해적단의 손에 넘어가 암시장에 팔렸습니다.
+해적단은 우주 해적과 밀수꾼이 들끓는 소굴 \1스타 시티 17\2에 자주 나타납니다.
+거기엔 내막을 아는 자가 있겠지만, 범죄자들이 싸움 한 번 없이 입을 열 리는 없습니다.
+우주 연방 전체가 파멸하기 전에 그 기술을 찾아내세요!
+[end]
+// ---- highway ----
+level_name_highway = 알파 항로
+loc_1_highway = 알파 항로 - 3B
+loc_2_highway = 제3 도약 관문 방면
+loc_3_highway = 78391-F 구역
+[text = level_desc_highway]
+\2위험한 외계 기술을 한동안 보관했던 해적 비밀 기지의 위치를 알아냈습니다.
+격분한 현지 폭력단이 당신의 목에 현상금을 걸었습니다.
+온 구역의 용병들이 당신을 잡으려 뒤쫓고 있습니다.
+공중 항로를 타면 스타 시티 17에서 빠져나갈 수 있겠지만, 단단히 각오하세요.
+[end]
+// ---- avatar ----
+level_name_avatar = 해적 기지
+loc_1_avatar = 해적 기지
+loc_2_avatar = 가스 거성 블루베리, 위성 A
+loc_3_avatar = 외곽 지대 XN-3485
+[text = level_desc_avatar]
+\2네크로드로이드 생성기를 보관했던 해적 기지를 찾아냈습니다. 한 가스 거성의 위성에 있습니다.
+간단히 스캔해 보니 지상의 방어 태세가 만만치 않습니다. 해적들이 거래 대금을 꽤 두둑이 챙기고
+그 돈으로 최신 군사 기술을 사들여 소굴을 요새로 만든 모양입니다.
+누가 생성기를 사 갔는지, 지금은 어디에 있는지 알아내세요.
+[end]
+// ---- xmas secret level ----
+level_name_xmas = 크리스마스 대소동
+loc_1_xmas = 크리스마스 대소동
+loc_2_xmas = 가스 거성 블루베리, 위성 B
+loc_3_xmas = 외곽 지대 XN-3485
+[text = level_desc_xmas]
+\2연말 기념으로 공개했던 보너스 \1비밀 스테이지\2입니다.
+알록달록한 얼음 지옥에서 적을 쓸어버리고 어딘가에 숨겨진 세 가지 비밀 무기를 모아 보세요!
+[end]
+// ---- moon ----
+level_name_moon = 달 식민지
+loc_1_moon = 달 식민지
+loc_2_moon = 조그-12 쌍성계
+loc_3_moon = 조그림 외곽 자치령
+[text = level_desc_moon]
+\2치명적인 기술을 누가 사들였는지 밝혀졌습니다. 음흉한 \1조그림\2 종족이
+이 기술을 무기 연구에 악용하고 있습니다! 외계 장치로 초병기를 개발하려는 첨단 연구소도 찾아냈습니다.
+무슨 무기인지 아직 알 수 없지만, 어떻게든 막아야 합니다.
+정보를 더 모을 시간이 없습니다. 사태가 악화되기 전에 위험한 기술을 확보하세요.
+[end]
+// ---- moon 2 ----
+level_name_moon2 = 복제 연구소
+loc_1_moon2 = YBX-7 복제 연구소
+loc_2_moon2 = 조그-12 쌍성계
+loc_3_moon2 = 조그림 외곽 자치령
+[text = level_desc_moon2]
+\2소행성에 파묻혀 있던 기록에서 그 행성의 두 번째 위성에 숨겨진 또 다른 기지의 좌표를 찾았습니다.
+조그림이 인공 병사를 생산하는 복제 시설로 보입니다.
+이곳을 파괴하는 건 주 임무에 꼭 필요하지 않지만, 이 구역까지 온 김에
+그 끔찍한 짓도 끝내 주는 건 어떨까요?
+[end]
+// ---- ast ----
+level_name_ast = 소행성대
+loc_1_ast =
+loc_2_ast = 168-C 소행성대
+loc_3_ast = UY-19762 구역
+[text = level_desc_ast]
+\2달 기지와 그 안의 인원을 전멸시켰습니다. 거대한 초인 병사를 만들려던
+끔찍한 계획도 완성되기 한참 전에 저지했습니다.
+그런데 뭔가 크게 잘못됐습니다. 사방에서 네크로드로이드 기술의 흔적이 포착됩니다.
+어찌 된 걸까요? 인근 소행성대 전체에서 신호가 잡힙니다. 현장으로 날아가 신호의 근원을 조사하세요.
+[end]
+// ---- sea ----
+level_name_sea = 물의 세계
+loc_1_sea = 조그림 군사 기지
+loc_2_sea = 남부 교도소 단지
+loc_3_sea = 조그림 인민공화국
+[text = level_desc_sea]
+\2소행성대에서 네크로드로이드 함선 무리를 요격했습니다. 조그림의 실험이 이미
+그 위험한 외계인들의 주의를 끌었으니 연구소 공격은 한발 늦은 셈입니다!
+그들은 어디서 온 걸까요? 무엇을 꾸미는 걸까요? 이런 정보를 거래하는 \1비밀 요원 레몬\2을 찾아가라는 제보가 들어왔습니다.
+우리에게 필요한 정보를 갖고 있을지도 모릅니다. 레몬은 현재 바다로 뒤덮인 감옥 행성에 있습니다.
+그를 구출하고 무엇을 아는지 알아내세요.
+[end]
+// ---- gigant ----
+level_name_gigant = 기간테리아
+loc_1_gigant = 기간테리아 프라임
+loc_2_gigant = 기간토르 피라미드 지대
+loc_3_gigant = GMTX-34258 구역
+[text = level_desc_gigant]
+\2상황이 좋지 않습니다. 네크로드로이드는 다른 차원에서 온 치명적인 존재로 밝혀졌습니다.
+인류에 적대적인 행동을 준비하고 있을 가능성이 큽니다.
+레몬 요원은 다른 차원을 연구하는 전문가 \1클룸푸스 교수\2를 찾아보라고 했습니다.
+교수라면 외계인에 대해 더 알고 있겠지만, 실종된 지 꽤 됐습니다. 마지막으로 목격된 곳은
+\1기간토르의 행성\2입니다. 위험하고 파괴적인 거대 로봇 종족이 사는 곳입니다. 즉시 출발하세요.
+[end]
+// ---- race ----
+level_name_race = 갤럭틱 검볼
+loc_1_race =
+loc_2_race = 갤럭틱 검볼 경주
+loc_3_race = 햄버거 성운
+[text = level_desc_race]
+\2우연히 불법 우주 경주에 끼어들었습니다. 치명적인 함정과 장애물을 뚫고 코스를 완주해
+특별 상품과 상금을 차지하세요. 함선에 더 좋은 장비를 달 기회입니다!
+[end]
+// ---- beer ----
+level_name_beer = 맥주 제국
+loc_1_beer = 맥주 제국
+loc_2_beer = 취한 선원자리
+loc_3_beer = 01001453 구역
+[text = level_desc_beer]
+\2기간테리아에서 클룸푸스 교수가 차원 여행 실험 도중 이른바 \1홀로그램 공간\2으로 사라졌다는 사실을 알아냈습니다.
+들어가기도 어렵지만, 돌아오기는 더 어려운 곳입니다.
+방법이 하나 있기는 합니다. 다만 목숨을 걸어야 합니다.
+은하계의 골칫거리이자 모두가 두려워하는 \1맥주 제국\2에
+교수를 데려오는 데 필요한 차원 도약 기술이 있다는 정보가 들어왔습니다.
+하지만 맥주 함대에서 그 기술을 빼내는 건 당신 같은 정예 조종사에게도 벅찰지 모릅니다.
+[end]
+// ---- bhole ----
+level_name_bhole = 양자 기지
+loc_1_bhole = 양자 기지
+loc_2_bhole = 6582 구역
+loc_3_bhole = 조그림 인민공화국
+[text = level_desc_bhole]
+\2맥주 제국의 도약 엔진을 확보했습니다. 이제 홀로그램 공간으로 들어갈 길을 찾아야 합니다. 한 가지 가능성이 있습니다.
+조그림의 관할 구역 중 한 곳에 \1양자 연구 기지\2가 있습니다. 그곳에서 블랙홀과
+시공간 왜곡에 관한 위험한 불법 실험을 진행 중입니다. 기지에 잠입하면
+그들의 장비로 홀로그램 공간에 통로를 열 수 있을지도 모릅니다. 방어가 철통같겠지만,
+운이 좀 따라 준다면 길이 열릴 겁니다.
+[end]
+// ---- retro ----
+level_name_retro = 홀로그램 공간
+loc_1_retro =
+loc_2_retro = 홀로그램 공간
+loc_3_retro = 위치 불명
+[text = level_desc_retro]
+\2양자 기지를 공격한 여파로 인근 위성의 시설이 연쇄 붕괴했습니다.
+그때 생긴 특이점에 빨려 들어갔지만, 납작하게 짓눌리는 대신
+운 좋게도 홀로그램 공간으로 빠져나왔습니다!
+이곳에는 어마어마한 수의 함선과 잔해가 떠다닙니다. 은하 곳곳의 블랙홀에 빨려 들어와
+이 다른 차원에 갇힌 듯합니다. 전방에 거대한 구조물이 포착됩니다.
+교수가 아직 살아서 그곳에 있기를 바랍니다.
+[end]
+// ---- insect ----
+level_name_insect = 곤충족 군락
+loc_1_insect =
+loc_2_insect = 곤충족 대군락
+loc_3_insect = 금지 구역
+[text = level_desc_insect]
+\2구출한 교수가 레몬의 가설을 확인해 주었습니다. 네크로드로이드는 파괴적인 종족입니다. 다른 차원을 발견할 때마다
+그곳을 침공해 모든 지적 생명체를 절멸시킵니다.
+최선의 방책은 그들의 본거지로 먼저 쳐들어가는 것입니다.
+하지만 그곳은 물리 법칙이 달라 함선을 보호할 \1차원 보호막\2이 필요합니다.
+알려진 기술 중 그 일을 해낼 수 있는 것은 하나뿐인데,
+실험용 함선에 실린 채 \1금지 구역\2 한복판에서 사라졌습니다.
+흉포한 \1곤충족\2의 서식지입니다. 구역을 탐색하고 함선을 찾아 보호막을 확보하세요.
+[end]
+// ---- lava ----
+level_name_lava = 네크로드로이드 본부
+loc_1_lava = 네크로드로이드 본부
+loc_2_lava = 적색 거성 쿼크-357
+loc_3_lava = 73463-F6 구역
+[text = level_desc_lava]
+\2차원 보호막을 확보했습니다. 이제 네크로드로이드가 우리를 멸망시키기 전에
+선제공격을 가할 기회가 생겼습니다.
+아군 첩보원이 머나먼 구역의 적색 거성계에서 적이 세운 거대한 기지를 포착했습니다.
+우리 우주와 그들의 차원 사이에 안정적인 통로를 확보하려는 전초 기지로 보입니다.
+기지를 공격하고 차원 관문을 찾아 침략군을 칠 준비를 하세요.
+[end]
+// ---- finale ----
+level_name_finale = 침략 전함
+loc_1_finale =
+loc_2_finale = 네크로드로이드 차원
+loc_3_finale = 위치 불명
+[text = level_desc_finale]
+\2드디어 마지막 공세입니다. 적이 누구도 막아낼 수 없는 거대한 \1침략 전함\2을 건조하고 있습니다.
+아직 완성되지는 않았습니다. 무기도 전부 가동되는 건 아니니 승산이 있습니다!
+최고의 장비를 갖추고 전투를 준비하세요. 침략군이 관문을 넘어 우리 우주에 도착하기 전에 격파해야 합니다!
+[end]
+// ---- shop ----
+level_name_shop = 상점
+loc_1_shop =
+loc_2_shop = 탄도 시험장 v0.1
+loc_3_shop = 모든 시스템 정상
+// ---- end ----
+level_name_end_normal = 끝
+[text = level_desc_end_normal]
+\2마지막 보스를 물리치자 돌아갈 수 있는 차원의 균열이 열렸습니다.
+\n\n
+\3균열을 통과하면 또 다른 현실에서 \1더 높은 난이도\3의 캠페인을 시작합니다. 주의하세요!
+한번 건너가면 돌아올 수 없습니다! 여기 머물러 스테이지를 몇 번 더 플레이하고
+다음 도전에 대비해도 좋습니다.
+[end]
+//------- MEDALS --------
+name_medal/medal_0 = 2급 정복자
+[text = desc_medal/medal_0]
+캠페인을 \1보통 난이도\2로 완료했습니다.
+[end]
+name_medal/medal_1 = 1급 정복자
+[text = desc_medal/medal_1]
+캠페인을 \1어려움 이상 난이도\2로 완료했습니다.
+[end]
+name_medal/medal_2 = 우주의 지배자
+[text = desc_medal/medal_2]
+캠페인을 \110번째 난이도인 궁극\2으로 완료했습니다.
+[end]
+name_medal/medal_3 = 흠잡을 데 없는 승리
+[text = desc_medal/medal_3]
+격추되지 않고 스테이지를 완료했습니다.
+[end]
+name_medal/medal_4 = 아케이드 챔피언
+[text = desc_medal/medal_4]
+한 번도 피격되지 않고 스테이지를 완료했습니다.
+[end]
+name_medal/medal_5 = 강철 심장
+[text = desc_medal/medal_5]
+한 임무에서 \1500점\2의 피해를 받고도 살아남았습니다.
+[end]
+name_medal/medal_6 = 황금 수집가
+[text = desc_medal/medal_6]
+한 임무에서 \1보너스의 75%\2를 모았습니다.
+[end]
+name_medal/medal_7 = 철의 베테랑 날개
+[text = desc_medal/medal_7]
+스테이지를 \1100회\2 완료했습니다.
+[end]
+name_medal/medal_8 = 정예 보스 사냥꾼
+[text = desc_medal/medal_8]
+\1보스급 적\2을 처치했습니다.
+[end]
+name_medal/medal_9 = 특급 보스 사냥꾼
+[text = desc_medal/medal_9]
+보스급 적을 \1100기\2 처치했습니다.
+[end]
+name_medal/medal_10 = 2급 파괴자
+[text = desc_medal/medal_10]
+누적 피해량이 \1100만\2을 넘었습니다.
+[end]
+name_medal/medal_11 = 1급 파괴자
+[text = desc_medal/medal_11]
+누적 피해량이 \11,000만\2을 넘었습니다.
+[end]
+name_medal/medal_12 = 청동 전공 십자장
+[text = desc_medal/medal_12]
+한 스테이지에서 \1최고 점수를 경신\2했습니다.
+[end]
+name_medal/medal_13 = 은빛 전공 십자장
+[text = desc_medal/medal_13]
+점수가 \1100만\2을 넘었습니다.
+[end]
+name_medal/medal_14 = 황금 전공 십자장
+[text = desc_medal/medal_14]
+점수가 \11,000만\2을 넘었습니다.
+[end]
+name_medal/medal_15 = 청동 별
+[text = desc_medal/medal_15]
+누적 적 처치 수가 \11천 기\2를 넘었습니다.
+[end]
+name_medal/medal_16 = 은빛 별
+[text = desc_medal/medal_16]
+누적 적 처치 수가 \15천 기\2를 넘었습니다.
+[end]
+name_medal/medal_17 = 황금 별
+[text = desc_medal/medal_17]
+누적 적 처치 수가 \11만 기\2를 넘었습니다.
+[end]
+name_medal/medal_18 = 청동 공중 파괴자
+[text = desc_medal/medal_18]
+한 스테이지에서 \1공중의 적 50%\2를 초과해 격파했습니다.
+[end]
+name_medal/medal_19 = 은빛 공중 파괴자
+[text = desc_medal/medal_19]
+한 스테이지에서 \1공중의 적 75%\2를 초과해 격파했습니다.
+[end]
+name_medal/medal_20 = 황금 공중 파괴자
+[text = desc_medal/medal_20]
+한 스테이지에서 \1공중의 적 90%\2를 초과해 격파했습니다.
+[end]
+name_medal/medal_21 = 청동 지상 파괴자
+[text = desc_medal/medal_21]
+한 스테이지에서 \1지상의 적 50%\2를 초과해 격파했습니다.
+[end]
+name_medal/medal_22 = 은빛 지상 파괴자
+[text = desc_medal/medal_22]
+한 스테이지에서 \1지상의 적 75%\2를 초과해 격파했습니다.
+[end]
+name_medal/medal_23 = 황금 지상 파괴자
+[text = desc_medal/medal_23]
+한 스테이지에서 \1지상의 적 90%\2를 초과해 격파했습니다.
+[end]
+name_medal/medal_24 = 청동 집행자
+[text = desc_medal/medal_24]
+한 스테이지에서 적 병력을 \1100명\2 넘게 처치했습니다.
+[end]
+name_medal/medal_25 = 은빛 집행자
+[text = desc_medal/medal_25]
+누적 적 병력 처치 수가 \11천 명\2을 넘었습니다.
+[end]
+name_medal/medal_26 = 황금 집행자
+[text = desc_medal/medal_26]
+누적 적 병력 처치 수가 \11만 명\2을 넘었습니다.
+[end]
+name_medal/medal_27 = 청동 탐험가
+[text = desc_medal/medal_27]
+한 스테이지에서 \1비밀 하나\2를 찾았습니다.
+[end]
+name_medal/medal_28 = 은빛 탐험가
+[text = desc_medal/medal_28]
+한 스테이지에 숨겨진 \1모든 비밀\2을 찾았습니다.
+[end]
+name_medal/medal_29 = 황금 탐험가
+[text = desc_medal/medal_29]
+게임에 숨겨진 \1모든 비밀\2을 찾았습니다.
+[end]

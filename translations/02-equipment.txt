@@ -1,0 +1,525 @@
+name_bomb/pig = P.I.G. 장군
+[text = desc_bomb/pig]
+투하하고 얼마 지나지 않아 공중에서 터지는 대형 집속 폭탄입니다. 폭발과 함께 강력한 자탄이 소나기처럼 쏟아집니다.
+[end]
+name_bomb/raven = 레이브-N
+[text = desc_bomb/raven]
+폭탄계의 킬러 퀸! 다이너마이트에 레이저 빔을 곁들이고 싶다면 선택지는 하나뿐입니다. 폭발 에너지 발생기를 절묘하게 조합해 명중하는 순간 파괴 광선을 뿜습니다. 머리가 펑 터질 만큼 끝내줍니다.
+[end]
+name_bomb/hells_bells = 헬스 벨스
+[text = desc_bomb/hells_bells]
+통 안에는 충돌 즉시 불이 붙는 인화성 물질이 가득합니다. 불길이 순식간에 넓게 번져 일대를 집어삼키고, 그 자리에는 엄청난 열기와 유독 가스가 남습니다.
+[end]
+name_bomb/johnson = 홀리 존슨
+[text = desc_bomb/johnson]
+이 묵직한 폭탄은 명중하면 강력한 반중력파를 일으켜 범위 안의 모든 물체를 높이 띄웁니다. 공중에 내던져진 적은 아무것도 못 하고 허우적대니 마저 처리하기도 쉽습니다.
+[end]
+name_bomb/mine = 기뢰 살포기
+[text = desc_bomb/mine]
+일정한 간격으로 기체 뒤에 기뢰를 떨어뜨려 뒤쫓아 오는 적을 맞이합니다. 기뢰는 활성화되면 주변의 적을 찾아 추적합니다.
+[end]
+name_bomb/maniac = 몽키 매니악
+[text = desc_bomb/maniac]
+폭발의 거대한 에너지를 한 방향으로 집중시키는 제어 장치를 탑재했습니다. 폭발 에너지가 불기둥이 되어 위로 솟구치며 그 앞을 가로막는 것은 모조리 녹입니다.
+[end]
+name_bomb/thumper = \6섬퍼 RB-500
+[text = desc_bomb/thumper]
+섬퍼 설명 미작성
+[end]
+name_bomb/time_bomb = \6시한폭탄
+[text = desc_bomb/time_bomb]
+시한폭탄 설명 미작성
+[end]
+name_bomb/subzero = \6서브제로
+[text = desc_bomb/subzero]
+서브제로 설명 미작성\n\n
+[end]
+name_bomb/travolta = 트라볼타
+[text = desc_bomb/travolta]
+전하를 띤 입자들을 부채꼴로 흩뿌리는 첨단 폭탄입니다. 입자들이 사방으로 튕겨 다니며 닿는 적마다 바싹 구워 냅니다.
+[end]
+name_bomb/gift = 서프라이즈 MF
+[text = desc_bomb/gift]
+올해는 착한 아이였을까요, 나쁜 아이였을까요? 이 녀석은 확실히 나쁜 쪽입니다!
+[end]
+name_bomb/vandal = 반달
+[text = desc_bomb/vandal]
+초보자부터 가볍게 뭐라도 부수고 싶은 분까지, 누구나 쓰기 좋은 기본 폭탄입니다. 적당한 가격에 위력도 쏠쏠합니다. 한 발 떨어뜨려 보세요. 뭔가 펑 터져 줘야죠!
+[end]
+//------------------------------------------------------------------------------
+// GUNBOTS
+//------------------------------------------------------------------------------
+name_gunbot/xenon = 제논 기가블래스터
+[text = desc_gunbot/xenon]
+제논은 작은 무기 회사 \0발리스틱 브라더스\2에서 만든 인기 건봇입니다. 건봇은 폭탄 투하구에서 별도의 포탑째 내려보내는 특수 무기로, 기체를 따라다닙니다. 폭탄을 쓸 수 없게 되는 대신 열도 나지 않는 보조 무기가 하나 생깁니다.
+[end]
+name_gunbot/godfinger = 갓핑거
+[text = desc_gunbot/godfinger]
+전설의 영화 \0신 III - 돌연변이 푼수 해골들의 습격\2에 등장한 소품입니다. 거대한 손 조각상 안에 자체 동력원과 번개 발생기를 넣어 주인공이 다른 등장인물에게 진노를 드러내는 장면에 썼습니다. 이제 적을 잿더미로 만드는 데에도 쓸 수 있습니다.
+[end]
+//------------------------------------------------------------------------------
+// DEVICES
+//------------------------------------------------------------------------------
+// mana spenders
+name_device/arcaball = \7아르카볼 AX-300
+quickinfo_device/arcaball = 이리저리 튕기며 적을 파괴하는 공을 방출합니다.
+[text = desc_device/arcaball]
+원래 건물을 철거하는 중장비의 부품이었습니다. 주변까지 마구 부숴 대는 통에 현장에서는 골칫거리였지만 군에서는 냉큼 채택했습니다. 이제는 어딘가에 부딪힐 때마다 폭발까지 일어납니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/bounce_x = \7바운스-X
+quickinfo_device/bounce_x = 네 방향으로 전격탄을 일제히 발사합니다.
+[text = desc_device/bounce_x]
+전장 전체를 감전시키기가 이렇게 쉬웠던 적은 없습니다! 강력한 전하를 띤 에너지 구체들이 한꺼번에 튀어나와 여기저기 부딪히고, 그때마다 수백만 볼트의 전격을 가합니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/energy_barrier = \7에너지 방벽
+quickinfo_device/energy_barrier = 잠시 동안 어떤 공격도 뚫을 수 없는 방벽을 세웁니다.
+[text = desc_device/energy_barrier]
+몇 초간 원호 모양의 역장을 펼쳐 날아오는 탄환과 광선을 완전히 막습니다. 업그레이드하면 지속 시간이 늘어나고 다른 방향에도 방벽이 생깁니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/mana_blast = \7파워 블래스트 ST-II
+quickinfo_device/mana_blast = 전방으로 강력한 에너지탄을 발사합니다.
+[text = desc_device/mana_blast]
+선테크의 2세대 파워 블래스트는 공격 장치의 대표 주자입니다. 반물질로 만든 플라스마탄이 앞에 있는 적을 모두 관통합니다. 사거리는 짧아도 파괴력은 절륜하며, 기체의 전체 출력이 높을수록 더 강해집니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/double_dragon = \7더블 드래곤
+quickinfo_device/double_dragon = 잠시 동안 모든 무기의 피해가 배가됩니다.
+[text = desc_device/double_dragon]
+특수 충전기가 기체에서 발사하는 탄환과 광선에 터무니없는 양의 에너지를 불어넣습니다. 오래 유지할 수는 없지만 그 짧은 순간만큼은 압도적인 화력을 뽐냅니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/mr_shock = \7쇼크웨이브
+quickinfo_device/mr_shock = 기체 주변의 탄환과 미사일을 없애고 범위 안의 모든 적에게 피해를 줍니다.
+[text = desc_device/mr_shock]
+시판용 교란장 발생기입니다. 강력한 에너지 파동을 기체 사방으로 내뿜어 주변의 모든 표적을 타격합니다. 날아오는 탄환과 로켓도 전부 증발시킵니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/hull_boost = \7선체 회복기
+quickinfo_device/hull_boost = 기체 HP를 회복합니다.
+[text = desc_device/hull_boost]
+반물질을 보조 선체 복원 장치로 보냅니다. HP를 회복하고 잠시 동안 받는 피해도 줄어듭니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/rocketeer = \7로켓티어
+quickinfo_device/rocketeer = 범위 안의 모든 적에게 미사일을 발사합니다.
+[text = desc_device/rocketeer]
+말하자면 잔뜩 강화한 복제 장치입니다. 어떤 미사일이 탑재되어 있든 그대로 복제해 기체 주변 사거리 안의 적 하나하나에게 한 무더기씩 퍼붓습니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/megabomb = \7메가밤
+quickinfo_device/megabomb = 다음 한 차례 투하하는 폭탄의 위력이 대폭 증가합니다.
+[text = desc_device/megabomb]
+반물질로 다음 투하분의 위력을 크게 끌어올립니다. 강화된 폭탄은 명중하면 파괴 입자를 방출합니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/total_cooler = \7완전 냉각기
+quickinfo_device/total_cooler = 잠시 기체를 얼립니다.
+[text = desc_device/total_cooler]
+이 거대한 극저온 발생기는 아주 짧은 시간 동안 기체의 열을 완전히 없애 줍니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/time_compressor = \7시간 압축기
+quickinfo_device/time_compressor = 잠시 시간의 흐름을 늦춥니다.
+[text = desc_device/time_compressor]
+엔진에 장착하면 몇 초간 기체 주위에 시간 거품이 생깁니다. 주위의 모든 것이 현저히 느려지는 동안 내 기체는 원래 속도로 움직이니 전투에서 한발 앞설 수 있습니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/armageddonator = \7아마게도네이터
+quickinfo_device/armageddonator = 강력한 에너지 광선을 방출합니다.
+[text = desc_device/armageddonator]
+알려진 우주에서 가장 강력한 반물질포입니다. 몇 초 동안 파괴 에너지 기둥을 뿜어 기체 앞을 가로막는 모든 것을 관통합니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/kaboom = \7콰광
+quickinfo_device/kaboom = 모든 드론을 폭파합니다.
+[text = desc_device/kaboom]
+모든 드론에 강력한 폭약을, 기체에는 기폭 장치를 설치합니다. 조종사가 드론을 폭파하면 그 주변의 모든 표적이 피해를 입습니다.\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+name_device/gravity_hole = \7중력 구멍
+quickinfo_device/gravity_hole = q
+[text = desc_device/gravity_hole]
+중력 구멍 설명 미작성\n\n\7이 장치는 반물질을 소모합니다.
+[end]
+// no-mana devices
+name_device/flipper = FTS-1 플리퍼
+quickinfo_device/flipper = 기체가 반대 방향을 보도록 뒤집습니다.
+[text = desc_device/flipper]
+이름난 우주 기술 업체 \0물리 법칙? 알 게 뭐람! 주식회사\2의 신제품이 조종사 여러분의 실력을 시험합니다. 작은 자세 제어 분사기들과 컴퓨터의 조종 보조 덕분에 기체를 뒤집고 엉뚱한 자세 그대로 날아다닐 수 있습니다. 이만한 기동성을 따라올 적은 없을 겁니다!
+[end]
+name_device/focus = 포커스
+quickinfo_device/focus = 역장과 드론의 중심을 기체에서 앞으로 옮깁니다.
+[text = desc_device/focus]
+\0포커스\2는 역장 발생기의 핵을 기체 앞으로 내보냅니다. 오라 효과뿐 아니라 자기장에 매인 드론까지 앞세워 적을 막거나 공격하고, 기체는 안전한 거리를 유지할 수 있습니다.
+[end]
+name_device/loadout_swapper = 장비 구성 전환기
+quickinfo_device/loadout_swapper = 전투 중 현재 장비 구성을 화물칸의 첫 번째 장비 구성과 맞바꿀 수 있습니다.
+[text = desc_device/loadout_swapper]
+노련한 용병이라면 장비 구성쯤은 다들 챙깁니다. 그런데 한창 전투 중일 때도 통째로 바꿀 수 있다면 어떨까요? 바로 그걸 해내는 기특한 장치입니다!
+[end]
+name_device/drone_radius = 리펄서
+quickinfo_device/drone_radius = 드론과 기체 사이의 거리를 조절할 수 있습니다.
+[text = desc_device/drone_radius]
+전자기장을 바꿔 기체를 따르는 모든 드론의 거리를 조절합니다. 편대를 넓게 펴면 공격에 유리하고, 바짝 모으면 날아오는 미사일과 탄환을 더 잘 막습니다.
+[end]
+name_device/remcon = 렘콘
+[text = desc_device/remcon]
+렘콘
+[end]
+name_device/jetpack = 제트팩 구조 장치
+quickinfo_device/jetpack = 조종사가 기체에서 비상 탈출할 수 있습니다.
+[text = desc_device/jetpack]
+JPR을 작동하면 조종사가 주 무기를 챙겨 전용 로켓 의자로 탈출합니다. JPR 용병 지원 시스템과 연결되어 있어 잠시 기다리면 회사에서 원래 기체와 똑같은 대체기를 보내 줍니다. 버린 기체를 적에게 날려 보내는 용도로 지원 제도를 악용하지 마세요!
+[end]
+name_device/rotary_cage = 회전 포좌
+quickinfo_device/rotary_cage = 전방 양옆의 보조 무기 두 문의 각도를 조절할 수 있습니다.
+[text = desc_device/rotary_cage]
+무기 슬롯을 개조해 기체 앞쪽의 위아래 무기 각도를 바꿀 수 있습니다. 정면부터 뒤쪽 45도까지 여러 조준 위치를 차례로 전환합니다.
+[end]
+name_device/shrinker = 축소기
+quickinfo_device/shrinker = 기체 크기를 줄입니다.
+[text = desc_device/shrinker]
+독특한 전투 장치로, \0HAM-12 햄스터화 발생기\2를 이용해 두 모드를 오갑니다. 햄스터화 모드에서는 기체가 작아지고 속도와 기동성이 높아져 적이 맞히기 훨씬 어렵습니다. 좁은 틈이나 난처한 상황도 쉽게 빠져나갈 수 있지만 모든 무기의 위력이 50% 감소합니다.
+[end]
+//------------------------------------------------------------------------------
+// EQUIPMENT
+//------------------------------------------------------------------------------
+name_equipment/am_generator = 반물질 발생기
+quickinfo_equipment/am_generator = 시간이 지나면 반물질을 생성합니다.
+[text = desc_equipment/am_generator]
+기체에서 안전하고 안정적으로 반물질을 만드는 방법입니다. 폭탄을 만들든, 친구나 동료에게 자랑하든, 공격용 \0U.L.T.R.A. 장치\2를 가동하든 반물질 발생기가 도와드립니다. 최신 세이프가드(TM) 기술로 초신성이 될 확률까지 최소화했습니다! 이건 놓치면 손해죠!
+[end]
+name_equipment/armor = 장갑
+quickinfo_equipment/armor = 선체 내구도를 높입니다.
+[text = desc_equipment/armor]
+장갑판을 덧대어 기체의 \0선체 내구도\2(HP)를 높입니다. 그만큼 더 많은 피해를 버틸 수 있습니다.
+[end]
+name_equipment/blast_projector = 탄환 투사기
+quickinfo_equipment/blast_projector = \1주 무기\0에서 발사한 탄을 복제해 모든 드론에서 발사합니다.
+[text = desc_equipment/blast_projector]
+투사기의 챔버가 \1주 무기\2에서 발사한 탄을 받아 기체와 주변의 \0드론\2 사이에 차원의 갈래를 만듭니다. 챔버를 통과한 물질과 에너지는 복제되어 각 드론 위치로 순간 이동합니다. 드론만 충분하다면 말 그대로 화력이 몇 배가 됩니다.
+[end]
+name_equipment/bomb_duplicator = 폭탄 복제기
+quickinfo_equipment/bomb_duplicator = 투하하는 모든 폭탄을 복제합니다.
+[text = desc_equipment/bomb_duplicator]
+원래 시그마-5 범죄 조직에서 금과 마약과 매춘부를 불리려고 만든 기술입니다. 폭탄까지 뭐든 복제할 수 있다는 사실이 알려지자 군에서도 인기를 끌었습니다. 가끔 조종석에 실탄이 나타난다는 소문은 전부 경쟁 업체의 새빨간 거짓말입니다!
+[end]
+name_equipment/presto_blasto = 프레스토 블라스토
+quickinfo_equipment/presto_blasto = 적을 처치한 자리에 기뢰가 생깁니다.
+[text = desc_equipment/presto_blasto]
+프레스토 블라스토 설명
+[end]
+name_equipment/buzzsaw = 원형 톱날
+quickinfo_equipment/buzzsaw = 조종 중인 모든 드론의 충돌 피해를 높입니다.
+[text = desc_equipment/buzzsaw]
+근접전을 즐기는 조종사들이 즐겨 찾는 개조 부품입니다. 모든 \0드론\2에 커다란 원형 톱날을 달아 근접 피해를 높입니다. 이 거대한 금속 원반의 절삭력은 정말 경이롭습니다.
+//As one of the space gladiators like to say: \n\6"It has to split!"
+[end]
+name_equipment/carnage_tv = 카니지 TV
+quickinfo_equipment/carnage_tv = 적 병력을 처치하면 추가 상금을 받습니다. 빠르게 연속 처치할수록 보상이 커집니다.
+[text = desc_equipment/carnage_tv]
+송신기를 탑재하는 순간 온 은하에 방송되는 카니지 TV 리얼리티 쇼의 출연자가 됩니다. 이 잔혹한 스포츠의 공인 사냥꾼이 되어 7조 명이 넘는 시청자에게 볼거리를 선사하세요. 시청자들이 가장 마음에 드는 학살자에게 투표하니 피바다를 만들 때마다 상금도 들어옵니다.
+[end]
+name_equipment/central_heat_sink = 중앙 방열기
+quickinfo_equipment/central_heat_sink = 기체의 과열을 늦춥니다.
+[text = desc_equipment/central_heat_sink]
+기체에 장착한 모든 무기의 발열 속도를 낮춥니다.
+[end]
+name_equipment/circulus = 시르쿨루스
+quickinfo_equipment/circulus = 기체 주위를 도는 방어 드론을 배치합니다.
+[text = desc_equipment/circulus]
+자기장으로 커다란 트로뮴 구체들을 기체 주위에 붙들어 둡니다. 이 금속은 거의 부서지지 않아 날아오는 탄환을 막는 방패로 제격입니다. 적에게 바싹 다가갈 배짱만 있다면 근접 무기로도 쓸 수 있습니다.
+[end]
+name_equipment/cooling_fan = 냉각 팬
+quickinfo_equipment/cooling_fan = 열을 더 빨리 방출합니다.
+[text = desc_equipment/cooling_fan]
+기체의 과열을 막으려면 열이 쌓이는 속도를 늦추거나, 쌓인 열을 더 빨리 내보내면 됩니다. 냉각 팬은 후자를 맡습니다.
+[end]
+name_equipment/demolisher = 철거 전문가
+quickinfo_equipment/demolisher = 건물 파괴도 적 처치로 집계합니다.
+[text = desc_equipment/demolisher]
+중앙 컴퓨터에 연결해 처치 판정 장치를 속이는 소형 장치입니다. 건물이 파괴될 때마다 적을 처치했다고 보고하므로, 적 처치를 조건으로 작동하는 기체의 모든 시스템이 영향을 받습니다.
+[end]
+name_equipment/device_connector = 장치 연결기
+quickinfo_equipment/device_connector = 두 장치를 동시에 작동시킵니다.
+[text = desc_equipment/device_connector]
+두 장치 슬롯을 연결해 반물질 한 통으로 둘을 동시에 가동합니다. 화력이 대폭 오르지만 장치를 따로 작동시킬 수는 없게 됩니다.
+[end]
+name_equipment/el_diablo = 엘 디아블로
+quickinfo_equipment/el_diablo = 열 제한을 해제합니다. 과열되면 기체에도 화상 피해를 입습니다.
+[text = desc_equipment/el_diablo]
+작은 부품 하나를 방열 장치에 부착해 모든 안전 제한을 해제합니다. 열이 100을 넘어도 쉬지 않고 발사할 수 있어 대단히 불법적이고 그만큼 위험합니다. 계속 쏘다간 기체에 불이 붙어 직접 피해를 입습니다.
+[end]
+name_equipment/fridge = 냉장고
+quickinfo_equipment/fridge = 기체의 과열을 조금 늦춥니다.
+[text = desc_equipment/fridge]
+근사한 빈티지 냉장고가 기체를 조금 식혀 줍니다. 문을 열어 보면 캔맥주도 몇 개 들어 있습니다.
+[end]
+name_equipment/garbage_collector = 고물 수거기
+quickinfo_equipment/garbage_collector = 보너스를 끌어당기며, 획득하면 피해가 증가합니다.
+[text = desc_equipment/garbage_collector]
+고물 수거기 설명 미작성
+[end]
+name_equipment/gem_connector = G.E.M. 연결기
+quickinfo_equipment/gem_connector = 전방 무기의 G.E.M.을 모두 주 무기에 연결합니다.
+[text = desc_equipment/gem_connector]
+전방 무기에 끼운 모든 G.E.M.을 주 무기에 연결합니다. 양옆의 보조 무기 두 문을 강화하는 대신, 여러 G.E.M. 강화 효과를 무기 하나에 모을 수 있습니다.
+[end]
+name_equipment/harmonic_amplifier = 고조파 증폭기
+quickinfo_equipment/harmonic_amplifier = 보호막이 완전히 충전되면 무기의 위력이 증가합니다.
+[text = desc_equipment/harmonic_amplifier]
+보호막이 설치되어 있으면 이 작은 회로가 보호막을 무기 전력망과 연결합니다. 보호막이 완충되면 남는 전력으로 무기 출력을 한계 이상으로 끌어올립니다. 보호막이 피격되어 재충전을 시작하면 효과가 사라집니다.
+[end]
+name_equipment/heat_valve = 열 배출 밸브
+quickinfo_equipment/heat_valve = 5초마다 남는 열을 방출합니다.
+param_heat_valve_limit = 열 한계: @val
+[text = desc_equipment/heat_valve]
+전함에서는 늘 무기 발열이 골칫거리입니다. 밸브가 주기적으로 기체 안의 온도를 확인하고 열을 불길에 실어 뿜어냅니다. 적도 녹여 버릴 만큼 뜨거우니 유용하기 그지없죠. 다만 선체에 배출구를 더 내야 해 내구도가 낮아집니다.
+[end]
+name_equipment/heavy_warheads = 중탄두
+quickinfo_equipment/heavy_warheads = 로켓과 폭탄의 피해를 높입니다.
+[text = desc_equipment/heavy_warheads]
+중탄두 설명 미작성
+[end]
+name_equipment/helios_aura = 헬리오스 오라
+quickinfo_equipment/helios_aura = 기체 주위에 적을 태우는 오라를 만듭니다.
+[text = desc_equipment/helios_aura]
+말하자면 전투용으로 개조한 거대한 전자레인지입니다. 기체 가까이에 고열의 오라를 만들어 범위 안에 들어온 표적에 화염 피해를 주고, 일정 확률로 불을 붙입니다.
+[end]
+name_equipment/hellfire = 헬파이어 발생기
+quickinfo_equipment/hellfire = 열을 무기의 위력으로 전환합니다.
+[text = desc_equipment/hellfire]
+기체의 열에서 에너지를 끌어내 무기 출력을 높입니다. 기체가 뜨거워질수록 탄환의 위력도 강해집니다.
+[end]
+name_equipment/mini_mine = 소형 기뢰
+quickinfo_equipment/mini_mine = 모든 폭탄이 명중할 때 소형 기뢰로 나뉩니다.
+[text = desc_equipment/mini_mine]
+\0폭탄\2 안에 소형 기뢰를 한 묶음 넣어 파괴력을 크게 높입니다. 개조 후에는 폭탄이 명중할 때마다 소형 기뢰가 흩어져 추가 폭발을 일으킵니다. 기뢰의 위력은 원래 폭탄의 위력에 비례합니다.
+[end]
+name_equipment/mr_shark = 미스터 샤크
+quickinfo_equipment/mr_shark = 적을 처치하면 대형 로켓이 나타납니다.
+[text = desc_equipment/mr_shark]
+[end]
+name_equipment/nanomachines = 나노머신
+quickinfo_equipment/nanomachines = 시간이 지나면 선체가 수리됩니다.
+[text = desc_equipment/nanomachines]
+기체 곳곳에 풀어 놓은 초소형 자동 기계들이 분자 수준에서 선체를 계속 수리합니다. 무기 시스템과 연결되어 있어 사격하는 동안에는 수리를 멈춥니다.
+[end]
+name_equipment/oppressor_field = 억압 역장
+quickinfo_equipment/oppressor_field = 적이 더 큰 피해를 받는 구역을 만듭니다.
+[text = desc_equipment/oppressor_field]
+근거리에 교란파를 방출해 물질의 분자 결합을 크게 약화합니다. 역장 자체가 적을 파괴하지는 않지만, 그 안에 있는 적에게 다른 탑재 무기를 명중시키면 피해가 크게 늘어납니다.
+[end]
+name_equipment/panic_attack = 패닉 어택
+quickinfo_equipment/panic_attack = HP가 30 미만으로 떨어지면 기체의 화력이 증가합니다.
+[text = desc_equipment/panic_attack]
+교전 중 선체 내구도가 바닥을 보이면 조종사의 목숨도 경각에 달립니다. 이때 패닉 어택이 나섭니다. 선체 내구도가 일정 수치 아래로 떨어지면 기내 시스템의 모든 안전장치를 무시하고 전 무기의 위력을 크게 끌어올립니다. 위험한 수지만, 위기를 돌파하는 한 방이 될 수도 있습니다.
+[end]
+name_equipment/quazitron = 콰지트론 모듈
+quickinfo_equipment/quazitron = HP 보너스를 획득할 때마다 반물질을 대신 받습니다.
+[text = desc_equipment/quazitron]
+모든 \0HP 보너스\2를 \0반물질\2로 바꾸는 특수 에너지 변환기입니다. 보너스로 손상된 기체를 고칠 수 없게 되지만 반물질 장치에 쓸 에너지가 훨씬 풍부해집니다.
+[end]
+name_equipment/shell_grenadeer = 탄피 척탄병
+quickinfo_equipment/shell_grenadeer = 빈 탄피가 소형 폭탄으로 바뀝니다.
+[text = desc_equipment/shell_grenadeer]
+생태 파시스트 테러 집단 ‘행복한 숲 마피아’의 기묘한 발명품입니다. 빈 탄피를 불안정한 폭발성 물질로 바꾸어 전함에서 나오는 쓰레기를 줄이겠다는 발상입니다. 이들은 엔진 배기가스와 승무원 똥까지 무기화한 것으로도 유명합니다.
+[end]
+name_equipment/scavenger = 잔해 수거기
+quickinfo_equipment/scavenger = 적을 처치하면 일정 확률로 소형 장갑이 떨어집니다.
+param_scavenger_armor = 장갑 보너스: \1+5 \0HP
+[text = desc_equipment/scavenger]
+특수 자동 수리 장치입니다. 파괴된 적함을 스캔해 잔해 속에서 아군 기체의 선체 내구도를 보강할 만한 부품을 찾아냅니다.
+[end]
+name_equipment/set_enabler = 세트 활성기
+quickinfo_equipment/set_enabler = 세트 아이템 하나만 장착해도 세트 효과가 적용됩니다.
+[text = desc_equipment/set_enabler]
+빠진 세트 아이템의 기능을 흉내 내는 극히 희귀한 칩입니다. 이 칩을 장착하면 세트 아이템 하나만으로 세트 효과를 전부 누릴 수 있습니다.
+[end]
+name_equipment/shield = 보호막
+quickinfo_equipment/shield = 피해를 막습니다.
+[text = desc_equipment/shield]
+격전 속에서 모든 탄환을 피할 수는 없습니다! 보호막이 상당량의 피해를 흡수해 기체를 지켜 줍니다.
+[end]
+name_equipment/stingray_defender = 스팅레이 디펜더
+quickinfo_equipment/stingray_defender = 기체가 피격될 때마다 소형 로켓을 발사합니다.
+[text = desc_equipment/stingray_defender]
+방어와 복수를 절묘하게 결합했습니다. 기체 장갑판 아래에 작은 로켓 발사기가 들어 있어 피격될 때마다 장갑판이 열리고 적을 향해 소형 미사일을 쏩니다. 감히 도장에 흠집을 냈겠다!
+[end]
+name_equipment/sulfuron_circuit = 설퓨론 회로
+quickinfo_equipment/sulfuron_circuit = 화염 피해를 높입니다.
+[text = desc_equipment/sulfuron_circuit]
+고에너지 플라스마로 기체의 모든 무기가 주는 화염 피해를 높입니다. 폭탄의 불길이든 고출력 광선으로 붙인 불이든 전부 더 뜨겁게 타오릅니다. 다만 회로 자체에서 나오는 열 때문에 기체의 기본 열 수치가 조금 올라갑니다.
+[end]
+name_equipment/supercharged_bomb = 슈퍼차저
+quickinfo_equipment/supercharged_bomb = 모든 폭탄이 명중할 때 일정 확률로 번개를 방출합니다.
+[text = desc_equipment/supercharged_bomb]
+강력한 발생기가 폭탄을 투하하는 순간 막대한 전자기 에너지로 충전합니다. 충전된 폭탄이 표적에 닿으면 일정 확률로 강력한 번개가 내리칩니다.
+[end]
+name_equipment/thundertron = 선더트론
+quickinfo_equipment/thundertron = 번개 피해를 높입니다.
+[text = desc_equipment/thundertron]
+강력한 발생기가 만들어 내는 막대한 전하 덕분에 모든 전기 피해가 증가합니다.
+[end]
+name_equipment/toxic_tank = 독성 탱크
+quickinfo_equipment/toxic_tank = 산성 피해를 높입니다.
+[text = desc_equipment/toxic_tank]
+독성 탱크 설명 미작성
+[end]
+name_equipment/zeldor_panzer = 젤도르 판저
+quickinfo_equipment/zeldor_panzer = 선체 내구도: \110\0 HP\n받는 모든 피해: \1-1\0 HP\n모든 HP 보너스: \1+1\0 HP
+[text = desc_equipment/zeldor_panzer]
+힐루란 조병창의 실험 기술인 ‘\0현실의 디지털화\2’로 선체 구조를 아원자 수준에서 통째로 바꿉니다. 기체 HP가 고정되는 대신 어떤 공격을 맞아도 피해가 정확히 1이 됩니다. 대부분의 조종사는 자살행위라지만, 이걸 아주 요긴하게 쓰는 이들도 있습니다.
+[end]
+name_equipment/zogon_insurance = 조곤 보험
+quickinfo_equipment/zogon_insurance = 선체가 위태로워지면\n긴급 장갑 팩을 지급합니다.\n\n위험 기준: \125\0 HP\n장갑 보너스: \1+50\0 HP
+[text = desc_equipment/zogon_insurance]
+조곤 보험은 모든 우주 용병의 든든한 동반자입니다. 선체 내구도가 위험 수준으로 떨어지면 특허 송신기가 신호를 보내고, 회사가 추가 장갑을 실은 배달선을 파견합니다.\n\1다음 배송까지는 1분이 걸립니다.
+[end]
+//------------------------------------------------------------------------------
+// GEMS
+//------------------------------------------------------------------------------
+item_desc_gem = \n\n\4총기 강화 장치(G.E.M.)는 무기를 개조하거나 특수 능력을 부여합니다.
+name_gem/acidator = 애시데이터
+quickinfo_gem/acidator = 무기에 부식 효과를 부여합니다.
+[text = desc_gem/acidator]
+특허 기술로 무기의 발사 장치에 강산성 화합물을 더합니다. 탄환이든 광선이든 에너지탄이든 가리지 않고 부식 효과를 실을 수 있습니다.
+|item_desc_gem|
+[end]
+name_gem/mouse_aim = 조준 보조기
+quickinfo_gem/mouse_aim = 마우스나 컨트롤러의 오른쪽 스틱으로 무기를 조준할 수 있습니다.
+[text = desc_gem/mouse_aim]
+무기 슬롯에 연결하면 원하는 방향 어디로든 총구를 돌릴 수 있습니다. 마우스나 컨트롤러의 오른쪽 스틱으로 조준하세요.
+|item_desc_gem|
+[end]
+name_gem/anarchon = 아나르콘
+quickinfo_gem/anarchon = 피해가 크게 늘어나지만 탄이 흩어집니다.
+[text = desc_gem/anarchon]
+대형 발전기가 피해를 크게 높이는 대신 무기가 몹시 불안정해집니다. 발사 방향이 원래 조준선에서 최대 45도까지 빗나갈 수 있습니다.
+|item_desc_gem|
+[end]
+name_gem/angler_mangler = 앵글러 맹글러
+quickinfo_gem/angler_mangler = 명중 각도에 따라 피해가 증가합니다.
+[text = desc_gem/angler_mangler]
+고에너지 역장이 발사 방향에 따라 탄환에 추가 피해를 부여합니다. 기체의 바로 위나 바로 아래로 쏠 때 효과가 가장 큽니다.
+|item_desc_gem|
+[end]
+name_gem/autotrack = 자동 추적기
+quickinfo_gem/autotrack = 가장 가까운 적을 자동으로 조준합니다.
+[text = desc_gem/autotrack]
+소형 조준 컴퓨터가 연결된 무기에 자동 조준 기능을 부여합니다. 가장 가까운 적을 포착해 계속 겨누므로 조종사는 날아오는 탄환을 피하는 데 집중할 수 있습니다.
+|item_desc_gem|
+[end]
+name_gem/criterion = 크라이테리언
+quickinfo_gem/criterion = 온전한 적에게 가하는 첫 타격의 피해가 크게 증가합니다.
+[text = desc_gem/criterion]
+전용 컴퓨터가 적의 약점을 찾아 첫 일격이 치명타가 되도록 무기를 조정합니다. \1피해를 입지 않은\2 적을 처음 명중시키면 피해가 몇 배로 늘어납니다.
+|item_desc_gem|
+[end]
+name_gem/damage_booster = 화력 증폭기
+quickinfo_gem/damage_booster = 무기의 위력이 증가하지만 선체가 약해집니다.
+[text = desc_gem/damage_booster]
+무기의 탄환과 광선이 전자기 터널을 지나며 막대한 에너지를 얻습니다. 다만 장치의 높은 출력과 심한 진동으로 선체 내구도가 떨어집니다.
+|item_desc_gem|
+[end]
+name_gem/dynamo = 다이나모
+quickinfo_gem/dynamo = 이 무기로 처치한 적에게서 주변 표적으로 강력한 번개가 튑니다.
+[text = desc_gem/dynamo]
+이 개조 부품을 장착한 무기로 적을 처치하면 에너지가 한꺼번에 솟구쳐 강력한 방전을 일으킵니다. 방전의 위력은 기체 출력에 비례합니다.
+//\n\6"Hey light head! Hey christmas tree!"
+|item_desc_gem|
+[end]
+name_gem/furnator = 퍼네이터
+quickinfo_gem/furnator = 무기에 화상 효과를 부여합니다.
+[text = desc_gem/furnator]
+무기에서 발사되는 모든 것을 고온으로 달굽니다. 표적에 불이 붙어 지속적으로 \9화상 피해\2를 입지만, 무기의 발열도 크게 늘어납니다.
+|item_desc_gem|
+[end]
+name_gem/heat_sink = 방열기
+quickinfo_gem/heat_sink = 무기의 발열을 줄입니다.
+[text = desc_gem/heat_sink]
+무기에서 발생하는 열을 줄이는 기본 냉각 장치입니다.
+|item_desc_gem|
+[end]
+name_gem/magnetrix = 마그네트릭스
+quickinfo_gem/magnetrix = 발사한 탄이 기체의 움직임을 따라갑니다.
+[text = desc_gem/magnetrix]
+견인 광선 기술로 기체와 이미 발사한 탄을 이어 주는 독특한 개조 부품입니다. 탄의 흐름이 기체를 따라 움직여 낱발의 탄환보다 한 줄기 광선에 가깝게 작용합니다.
+|item_desc_gem|
+[end]
+name_gem/equalizer = 이퀄라이저
+quickinfo_gem/equalizer = 무기의 초당 피해량을 기체에서 가장 강력한 무기와 같게 맞춥니다.
+[text = desc_gem/equalizer]
+탑재 장비를 스캔해 가장 강력한 무기의 출력을 복제합니다. 화력은 약하지만 독특한 기능이 있는 무기에 대형 포의 위력을 더해 보세요.
+|item_desc_gem|
+[end]
+name_gem/missile_hit = 미사일 버스터
+quickinfo_gem/missile_hit = 발사한 탄으로 적 미사일을 요격할 수 있습니다.
+[text = desc_gem/missile_hit]
+전자 시스템과 추적 장치를 결합해 적 미사일을 공중에서 맞혀 파괴할 수 있게 합니다. 이제 성가신 유도탄을 피해 끝없이 춤출 필요가 없습니다!
+|item_desc_gem|
+[end]
+name_gem/muon_time_ring = 뮤온 시간 고리
+quickinfo_gem/muon_time_ring = 수명이 제한된 발사체가 더 오래 유지됩니다.
+[text = desc_gem/muon_time_ring]
+고리를 통과한 탄은 상대론적 효과로 더 오래 존재합니다. 금방 사라지는 탄환도 더 멀리 날아가므로 사거리가 짧은 무기에 유용합니다.
+|item_desc_gem|
+[end]
+name_gem/vampirion = 뱀피리온
+quickinfo_gem/vampirion = 명중한 적에게서 에너지를 흡수해 기체 HP를 회복합니다.
+[text = desc_gem/vampirion]
+외계의 에너지 전송 기술을 바탕으로 만든 장치입니다. 무기가 표적의 에너지를 조금씩 빼앗아 기체의 선체 내구도를 회복합니다.
+|item_desc_gem|
+[end]
+//------------------------------------------------------------------------------
+// OTHER
+//------------------------------------------------------------------------------
+name_other/gumball_trophy = 검볼 트로피
+quickinfo_other/gumball_trophy = 은하 검볼 레이스 우승 상품입니다.
+[text = desc_other/gumball_trophy]
+악명 높은 은하 검볼 레이스의 우승 트로피입니다. 질 나쁜 플라스틱을 대충 빚고 금속처럼 보이게 칠해서 퍽 싸구려 티가 납니다. 속은 빈 듯한데 흔들면 안에서 뭔가 달그락거립니다.
+[end]
+name_other/crate = 화물 컨테이너
+quickinfo_other/crate = 무엇이 들었는지 알 수 없는 잠긴 상자입니다.
+[text = desc_other/crate]
+일반 상업용 화물 컨테이너는 전자 잠금장치로 보호됩니다. 잠금장치를 건드리면 자폭할 위험이 커서 해적들은 보통 잠긴 채로 헐값에 넘깁니다. 다만 \1아타릭스\2라는 특수 해킹 도구가 있으면 열 수 있습니다.
+[end]
+name_other/crate_debris = 화물 잔해
+quickinfo_other/crate_debris = 부서진 화물 컨테이너입니다. 가치가 없습니다.
+[text = desc_other/crate_debris]
+누군가 이 컨테이너의 잠금장치를 손보다 실패했습니다. 상자가 자폭하면서 내용물까지 모두 타 버렸습니다.
+[end]
+name_other/atarix = 아타릭스 2000
+quickinfo_other/atarix = 잠긴 화물 컨테이너를 열 수 있는 소형 컴퓨터입니다.
+[text = desc_other/atarix]
+보안 화물 컨테이너의 잠금을 푸는 작고 쓸모 많은 컴퓨터입니다. 귀한 물건일수록 상자에 단단히 잠겨 있기 마련이죠. 이 장치로 열면 내용물을 손상시킬 위험도 없습니다.
+[end]
+name_other/bounty_hunter = 현상금 사냥꾼
+quickinfo_other/bounty_hunter = 전장의 해적선을 표시합니다. 격파하면 추가 수입을 얻습니다.
+[text = desc_other/bounty_hunter]
+현상금 사냥꾼 면허가 있으면 연방 경찰 명부를 조회해 마주친 함선 중 수배된 해적을 식별할 수 있습니다. 해적선을 격파하면 추가 점수와 보상을 받습니다. 이름난 해적 두목을 잡아 가까운 관할 기관에 넘기면 그 목에 걸린 현상금도 받을 수 있습니다.
+[end]
+name_other/xenoform = 제노폼
+quickinfo_other/xenoform = 제노폼 정보 미작성
+[text = desc_other/xenoform]
+제노폼 설명 미작성
+[end]
+name_other/xenoform_egg = 제노폼 알
+quickinfo_other/xenoform_egg = 제노폼 알 정보 미작성
+[text = desc_other/xenoform_egg]
+제노폼 알 설명 미작성
+[end]
+name_other/greed_box = 탐욕의 상자
+quickinfo_other/greed_box = 탐욕의 상자 정보 미작성
+[text = desc_other/greed_box]
+탐욕의 상자 설명 미작성
+[end]
+name_other/loadout = 장비 구성
+quickinfo_other/loadout = 기체의 장비 구성을 저장합니다.\n\n현재 장착 중인 구성과 맞바꿀 수 있습니다.
+[text = desc_other/loadout]
+기체에 장착한 모든 무기와 장비의 정보를 저장하는 전용 컴퓨터입니다. 버튼 하나만 누르면 저장된 구성을 복원합니다. 필요한 아이템은 화물칸에서 가져오므로, 일부를 팔아 버렸다면 구성이 온전히 복원되지 않을 수 있습니다.
+[end]
+name_other/duck = 고무 오리
+quickinfo_other/duck = 비밀 장소를 표시하는 시시한 장난감 오리입니다. 거래할 수 있습니다.
+[text = desc_other/duck]
+\0비밀 장소를 표시하는 시시한 장난감 오리\2가 돌아왔습니다!\n\n 팔아서 푼돈을 벌 수 있습니다. 이번에는 전부 모으면 극비 초특급 보너스라도 있을지 모르죠? 글쎄요? 누가 알겠어요. 난 모르는데. 알아도 안 가르쳐 줄 거고요. 와, 아직도 읽고 있네요. 대단한데요. 시간이 꽤 남아도나 봐요?
+[end]
+name_other/teddy = 곰 인형
+quickinfo_other/teddy =  거래할 수 있습니다.
+[text = desc_other/teddy]
+앙증맞은 곰 인형입니다. 꾹 누르면 “저 빌어먹을 자식들을 날려 버려!” 하고 앵앵거립니다.
+[end]
+name_other/beer = 맥주
+quickinfo_other/beer = 마시거나 거래할 수 있습니다.
+[text = desc_other/beer]
+생선 배설물을 물에 푼 듯한 맛이 나는 역겹고 밍밍한 술입니다. 아인호프 맥주 제국이 무너진 뒤 은하 주류 시장에 남은 맥주가 이것뿐이라 어디서나 팔립니다. 서글픈 시대입니다.

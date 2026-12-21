@@ -1,0 +1,280 @@
+name_test_gun = \8시험용 총
+name_test_gun_2 = \8시험용 총 2
+[text=desc_test_gun_2]
+\n 초당 피해량 500 - 단계 2000
+\n 초당 피해량 1000 - 단계 2010
+\n 초당 피해량 1600 - 단계 3000
+\n 초당 피해량 3000 - 최상위 무기(단계 3015)
+[end]
+name_test_bomb = \8시험용 폭탄
+name_test_device/blast = \8시험용 폭발 장치
+name_test_heat_hot_fast = \8발열 시험용 고온 고속
+name_test_heat_hot_slow = \8발열 시험용 고온 저속
+name_test_heat_hot_slow2 = \8발열 시험용 고온 저속 2
+name_test_heat_cold_fast = \8발열 시험용 저온 고속
+name_test_heat_cold_slow = \8발열 시험용 저온 저속
+[text = welcome_text]
+\36월 업데이트
+\n
+\n\8정식 출시를 앞두고 자잘한 버그를 고치고 게임을 다듬는 한편,
+\n이번에는 커다란 놀거리도 두 가지 준비했습니다.
+\n
+\n\3홀로 공간:
+\n\8꽤 애를 먹인 스테이지입니다. 적은 이전 스테이지에서 데려와 손이 덜 갔지만,
+\n입체로 보이는 배경에는 공을 좀 들였습니다.
+\n이렇게 넓은 곳에서 난이도별 균형을 맞추는 일도 만만치 않았습니다.
+\n특히 난이도 사이의 격차는 아직 손볼 곳이 있을지도 모릅니다.
+\n플레이해 보신 분들의 의견을 기다립니다. 마지막에는 산산이 부술 구조물이 등장합니다.
+\n보스처럼 행동하지만 엄밀히 말해 보스는 아닙니다.
+\n
+\n\3최후의 전투:
+\n\8여러 단계에 걸쳐 거대한 적 전함을 상대합니다. 부술 곳도 한가득입니다.
+\n이렇게 크고 복잡한 물체의 움직임과 연출을 맞추느라 꽤 애를 먹었습니다.
+\n덕분에 이번에는 처음으로 전투 도중에
+\n체크포인트까지 넣었습니다. :D
+[end]
+/*
+[text = welcome_text]
+\3APRIL "DIFFICULTY" UPDATE
+\n\8This is a minor update but with some major changes to the game's core:
+\n
+\n\3Gameplay changes:\8
+\n- Changed difficulty progression: Easier in the beginning but gets tough quicker.
+\n- Change score progression: More in the beginning. Less on higher difficulties.
+\n- Achievements and medals should work now.
+\n
+\n\3Items:\8
+\n- Powers and prices of bombs have been adjusted (boosted in many cases).
+\n- Fixed Helix missile and Equalizer gem.
+\n- New high end missiles: Banjo, Hailstorm.
+\n- New high end bombs: General P.I.G., Mine Deployer, Acid Storm.
+\n
+\n\3Other Fixes:\8
+\n- Hardcore mode skips tutorial.
+\n- Fixed unkillable Queen Larva. Queen telegraphs beam attack better.
+\n- Beer Core's pretzel does much less damage.
+\n- Various fixes of secret levels. (Cloning Colony should always appear now.)
+[end]
+[text = welcome_text]
+\3MARCH UPDATE
+\n
+\n\8We have a ton of news after the long pause!
+\n\3Main updates for gameplay:\8
+\n- 2 new bosses for Beer level and Insect level.
+\n- New secret level with a ton of troops combined with the return of Carnage TV equipment.
+\n- Secrets should work properly now.
+\n- Leaderboards.
+\n- New ship parts and camouflages to customize the player's ship.
+\n\3Items:\8
+\n- Much steeper pricing of devices.
+\n- A lot of new guns (too many to list here) + secret Duck gun and Excrementor. :D
+\n- New gems: Criterion, Acidator, Muon Time Ring + end game item Equalizer
+\n- New missiles: Red Mamba, Phoenix, Barracuda, Helix
+\n- New device: Armagedonator
+\n- New equipment: Carnage TV, Zogon's Insurance + end game item Set Enabler
+\n\3Other:\8
+\n- A lot of text corrections based on feedback from BrewBreuw (Slurr). Thanks mate!
+[end]
+[text = welcome_text]
+\3NOVEMBER "DIFFICULTY" UPDATE
+\n
+\n\3What's new:
+\n\8
+\nBiggest change: We've added several new features to enemies and levels
+\non higher difficulties, to add challenge beyond just higher toughness:
+\nbarriers, beamers, mine deployers, turrets, missile launchers, death bombs, etc.
+\n
+\n\3We have also changed the following:\8
+\n
+\n- HARDCORE MODE should work now.
+\n- Significantly reduced score/money.
+\n- First few levels and bosses on Normal difficulty should be easier.
+\n- Vampirion's healing power is halved.
+\n- Energy Barrier and Rammer have slightly smaller collision to avoid
+\n  complete blocking of all incoming threads.
+[end]
+[text = welcome_text]
+\3NOVEMBER UPDATE
+\n
+\n\3What's new:
+\n\8
+\n- New levels: Lava planet, Secret race level
+\n- New section in tutorial to introduce devices.
+\n- New device Energy Barrier that is part of the ship's loadout from start.
+\n- More new devices: Hull Boost, Kaboom, Double Dragon (Hard), Arcaball (Nightmare)
+\n- New equipment: Scavenger, Quazitron Module (Hard), Fridge, Central Heat Sink,
+\n  Device Connector (Nightmare), Demolisher (Hard)
+\n- New bombs: Vandal, Black Friday, Hell's Bells (Hard)
+\n- UI: Mission Failed screen. New Hero faces. Font size option.
+\n- Reworked game modes. \1Casual\8 now progresses in difficulty, just like \1Standard\8.
+\n- Preparation for \1Hardcore\8 mode. (Not working yet.)
+\n- Various tweaks and fixes as always.
+[end]
+[text = welcome_text]
+\3OCTOBER UPDATE
+\n
+\n\8A lot of items and a new level are incoming in this update.
+\nEinhoff beer empire strikes back!
+\n
+\n\3What's new:
+\n\8
+\n- New level: Beer Empire
+\n- New devices: Total Cooler, ShockWave, Time compressor.
+\n- New guns: Viper Gun, Clint Chaingun, Superkiller, Blackfist, two Kaiser cannons
+\n        (new set items!), Super-Tornado, Xetec, Flamethrower, VX Quattro, Tesla Devastator.
+\n- New missiles: Nova, Tigerfun, Trident.
+\n- UI change: larger font, debriefing screen.
+\n- Various minor tweaks and fixes as always.
+[end]
+[text = welcome_text]
+\3JULY UPDATE
+\n\8Here we come with the next update. The game went through massive
+\noverhaul of enemy toughness, weapon power and prices, so some
+\nserious testing is needed.
+\n
+\n\3What's new:
+\n\8
+\n- Major changes to enemy toughness, weapon powers and prices.
+\n- Two new levels: Asteroid Field, Quantum Research Base
+\n- New weapons: J.C. Superstar, Side Arm, Toxican, Zombie
+\n  Blues (all on Normal)
+\n- New GEM: Dynamo (Hard)
+\n- New equips: Harmonic Amplifier (Hard), Shell Grenadier (Hard),
+\n  Supercharged Load (Nightmare)
+\n- Various minor tweaks and fixes as always.
+[end]
+[text = welcome_text]
+\3MAY UPDATE
+\n\8
+\n- New levels: Starway Alpha, Insect Colony
+\n- New features: Loadouts, Local co-op
+\n- New objects: Ice crates and Xeno crates
+\n- New weapons: Shogun, Vulcan
+\n- New bombs: Acid Cloud, Monkey Maniac
+\n- New gems: Anarchon, Magnetrix
+\n- New device: Loadout Swapper
+\n- New equips: Cooling Fan, Heat Valve, Panic Attack, Zeldor Armor
+\n- Many various bug fixes and adjustments.
+[end]
+[text = welcome_text]
+\3MARCH UPDATE
+\n\nNew items:\8
+\n- Atarix! You can hack cargo crates now.
+\n- Bomb Cauldron. Available on Normal.
+\n- Bomb Dragonball. Available on Hard.
+\n- Device Rotary Cage. Available on Hard.
+\n- Gem Angler Mangler. Available on Hard.
+\n- Weapon Hexagun. Available on Nightmare.
+\n- Miscellaneous items Teddy and Wander-Wurst as rewards from crates.
+\n\n\3Bug fixes and other changes:\8
+\n- Fixed bug with firing AM devices even without AM.
+\n- Two Focuses or Repulsors should no longer interfere with each other.
+\n- Repulsor shows in shop. (Wasn't showing before due to a bug.)
+\n- Fixed saving after Alt+F4.
+\n- B-1 bomb can be upgraded now to make it consistent.
+\n- Properly implemented leaderboards. Can be tested with Mortal Tetrix.
+[end]
+[text = welcome_text]
+\3FEBRUARY UPDATE
+\8\n\n
+Here we are with our "February" update, with a bit of a delay because
+\nwe needed to take our time with some of the new types of enemies.
+\n\n
+The core of the update is a new level. Hopefully, it's gonna be fun
+\nand quite challenging (it was for us). We also have several
+\nsmaller changes:
+\n\n- Fixed overheat cheating when you repeat fire in the overheat zone.
+\n- Fixed Stingray damage on levels 2-4.
+\n- Blast Projector stops the main gun, if you have at least one drone.
+\n- New item Jet Pack (device).
+\n- New item Godfinger (gunbot).
+\n- New item ElectroBall (weapon).
+\n- Fixed level meter in shop TV, when the player doesn't have enough money.
+[end]
+[text = welcome_text]
+\3JANUARY UPDATE
+\8\n\n
+After the December release we focused on all the feedback, so no new
+\nlevels this time. But we have a lot of changes:
+\n\n- No tabs in the shop. Item categories are all listed in one panel.
+\n- Improved navigation in the shop. On gamepad, trigger+stick does big jumps.
+\n- Primary button is always selected now, never swap.
+\n- Auto-sorting button for cargo inventory.
+\n- Profile menu shows ranks and some new statistics.
+\n- Reworked options with mouse controls setup and several new options.
+\n- Reworked HUD and mini-HUD on the ship.
+\n- 4 new equipment items. 2 new devices.
+\n- Blast projector copies only one shot of the main gun. Makes no heat.
+\n- Scrolling speed has been slightly slowed down.
+\n- Major rework of heat. It only builds up while shooting now.
+\n- Hero dies, when caught on the left edge with a collision.
+\n- Heaps of minor fixes and tweaks.
+[end]
+[text = welcome_text]
+\3UPDATE #2\n
+XMAS MAYHEM
+\8\n\n
+Merry Christmas to everyone! We dusted off our\n
+last year's joke with Xmas Mayhem level and turned\n
+it into an actual playable part of the game!\n
+\n
+\3What's new in this update:\8\n
+- Mouse control\n
+- New \3secret level\8 Xmas Mayhem\n
+- New collecting challenge in the Xmas level\n
+- New achievements for the Xmas level\n
+- 3 new Xmas weapons that create an \3item set\8\n
+with a special bonus feature on completion\n
+[end]
+[text = welcome_text]
+\8WELCOME TO EARLY ACCESS OF \3JETS'N'GUNS 2
+\8\n\n
+Please note that the game is in development now\n
+and is in an unfinished state. You can contact us\n
+with suggestions and bug reports on Steam forums\n
+or through our social media.\n
+\n
+Thanks for your support and good luck with\n
+smashing space evildoers!\n
+\n
+Rake in Grass
+[end]
+*/
+[text = game_mode_casual_desc]
+\1캐주얼 모드\3는 처음 비행하는 조종사가 게임의 여러 시스템을 천천히 익히기에 좋습니다.
+\n
+\n- 총 한 정을 더 가지고 시작합니다.
+\n- 시작부터 쓸 수 있는 자금이
+\n  넉넉합니다.
+\n- 적이 더 약합니다.
+\n- 임무를 다시 플레이해 번 돈도 전부 받습니다.
+[end]
+[text = game_mode_standard_desc]
+\1표준 모드\3에서는 만만치 않은 적을 상대로 조종 실력을 시험할 수 있습니다.
+\n
+\n- 추가 무기나 자금 없이 시작합니다.
+\n- 적의 내구도가 기본 수치로 적용됩니다.
+\n- 임무를 다시 플레이할 때는 종전 최고 점수를
+\n  넘어야 추가 보수를 받습니다.
+[end]
+[text = game_mode_hardcore_desc]
+\3경고!
+\n\n\9하드코어 모드\3의 규칙은 \1표준 모드\3와 같지만 목숨은 하나뿐입니다. 격추되면 게임이 끝나고 처음부터 다시 시작합니다.
+\n\n위험을 감수할 각오가 섰다면 계속하세요!
+[end]
+[text = casual_victory]
+\3축하합니다!
+\n\n
+\8최후의 승리를 거머쥐었습니다!\n
+\3캐주얼 \8난이도로 캠페인을 완료했습니다.
+\n\n
+더 싸우고 싶다면 캐주얼로 새 캠페인을 시작하거나\n
+\3보통 \8난이도에 도전해 보세요.\n
+보통 난이도에서는 한층 치열한 전투가 기다립니다.\n
+승리하면 그보다 더 높은 난이도에도\n
+도전할 수 있습니다!
+\n\n
+행운을 빕니다!
+[end]
+//===== LEVEL texts ======
+main_hp = @main_hp

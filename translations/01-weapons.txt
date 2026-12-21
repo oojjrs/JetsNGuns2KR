@@ -1,0 +1,472 @@
+/*
+text colors:
+0 - default "golden"
+1 - yellow
+2 - dark orange
+3 - white
+4 - grey
+6 - cyan
+7 - purple
+8 - green
+9 - red
+Special symbols:
+\u2710 = Z symbol
+\u2711 = Left MB
+\u2712 = Right MB
+\u2713 = Middle MB
+\u2716 = gp X
+\u2717 = gp Y
+\u2718 = gp A
+\u2719 = gp B
+\u2720 = gp LT
+\u2721 = gp RT
+\n = break line
+*/
+game_mode_0 = 캐주얼
+game_mode_1 = 표준
+game_mode_2 = \9하드코어
+difficulty_0 = 제로
+difficulty_1 = 보통
+difficulty_2 = 어려움
+difficulty_3 = 악몽
+difficulty_4 = 지옥
+difficulty_5 = 광기
+difficulty_6 = 초인
+difficulty_7 = 종말
+difficulty_8 = 신
+difficulty_9 = 불가능
+difficulty_last = 궁극
+hero_rank_0 = 신병
+hero_rank_1 = 이병
+hero_rank_2 = 상병
+hero_rank_3 = 병장
+hero_rank_4 = 사관후보생
+hero_rank_5 = 소위
+hero_rank_6 = 중위
+hero_rank_7 = 대위
+hero_rank_8 = 소령
+hero_rank_9 = 대령
+hero_rank_10 = 장군
+hero_rank_11 = 항성 사령관
+hero_rank_12 = 우주 제독
+hero_rank_13 = 은하의 챔피언
+hero_rank_14 = 수호경
+hero_rank_15 = 전설의 영웅
+leaderboards_title = \1JETS'N'GUNS 2 \3순위표
+leaderboards_no_data = \4데이터가 없습니다. 연결이 끊겼나요?
+not_set = 미설정
+tutor_leave = 안전 구역을 벗어납니다. 진행하기 전에 기체를 점검하십시오. 안전장치가 해제되었습니다. 이후의 안전은 보장할 수 없습니다.
+tutor_destroy = 표적을 파괴하세요
+tutor_w_test = 무기를
+tutor_w_weapons = 시험 발사하세요
+tutor_w_heat = 무기가\n과열되면\n사격을 멈추세요
+tutor_b_bombs = 폭탄을\n투하해\n보세요
+tutor_b_reload = 폭탄은\n재장전이\n필요합니다
+tutor_d_barrier = 방벽 장치로\n광선을 막으세요
+tutor_thanks = 협조해\n주셔서\n감사합니다
+[text = end_level_text]
+축하합니다!\n\n Jets'n'Guns 2 앞서 해보기 버전을 모두 완료했습니다.\n 이곳은 마지막 스테이지를 대신하는 임시 구역입니다.\n 상점으로 돌아가거나 더 높은 난이도로 계속 플레이할 수 있습니다.
+[end]
+[text = end_level_text_casual]
+축하합니다!\n\n Jets'n'Guns 2 앞서 해보기 버전의 캐주얼 모드를 완료했습니다.\n 이곳은 마지막 스테이지를 대신하는 임시 구역입니다.\n 상점으로 돌아가 계속 플레이할 수 있습니다.\n 더 어려운 도전을 원한다면 보통 모드로 플레이해 보세요.
+[end]
+default_player_name_1 = 매버릭
+default_player_name_2 = 아이스맨 //Tom Kazansky - Civilni jmeno Icemana z Topgunu
+//HUD
+hud_score = 점수
+hud_score_remains_to_record = 최고 기록까지//Remains to record
+hud_score_over_record = 수익 //Record overcome
+hud_hp = HP
+hud_jet_pack = 제트팩
+hud_hp_text = HP
+hud_danger = 위험
+hud_recovery = 회복
+hud_ship_ready = 기체 준비 완료!
+//Messages & Warnings
+game_paused = 일시 정지
+checkpoint_reached = 체크포인트 도달
+checkpoint_revive_reached = 플레이어 2가 전투에 복귀했습니다!
+checkpoint_revive = 부활
+hud_warning_hull_critical = 선체 파손 임박!
+hud_warning_shield_out = 보호막 소진!
+hud_warning_mana_rady = U.L.T.R.A 준비 완료
+hud_warning_score = 점수 +@score
+hud_warning_hp = 선체 내구도 +@hp
+hud_warning_mission_completed = 임무 완료!
+hud_warning_mission_failed = 임무 실패!
+hud_warning_ship_destroyed = 기체 파괴!
+hud_warning_gravity_low = 저중력!
+hud_warning_gravity_collapses = 중력 붕괴!
+//Carnage tv jingles
+carnage_tv_level_1 = 연속 격파!
+carnage_tv_level_2 = 무자비!
+carnage_tv_level_3 = 대학살!
+carnage_tv_level_4 = 피바다!
+carnage_tv_level_5 = 잔혹무도!
+carnage_tv_level_6 = 몰살!
+carnage_tv_level_7 = 완전 초토화!
+//Bonuses
+bonus_power_taken = 화력 두 배!
+bonus_cargo_taken = 화물 획득
+bonus_duck_taken = 비밀 고무 오리 발견
+bonus_hitchhiker_taken = 은하계 히치하이커 탑승
+/*
+bonus_mana_small_taken = Antimatter +10
+bonus_mana_medium_taken = Antimatter +25
+bonus_mana_big_taken = Antimatter +50
+*/
+bonus_mana_taken = 반물질 +@val
+bonus_secret_level_found = 비밀 스테이지 발견!
+bonus_xmas_voucher_taken = 선물을 받았습니다!
+bonus_xmas_sledger_safe = 썰매꾼을 구했습니다!
+secret_found = 비밀 발견!
+//------------------------------------------------------------------------------
+// ERROR MESSAGES
+[text = error_item_does_not_fit]
+\9이 종류의 아이템은 여기에 장착할 수 없습니다.
+[end]
+[text = error_equipment_collision]
+\9같은 종류의 장비가 이미 작동 중이라 이 장비는 비활성화됩니다.
+[end]
+[text = error_no_main_weapon]
+\9전방 주무기 슬롯이 비어 있어 이 장비는 비활성화됩니다.
+[end]
+[text = error_gem_does_not_fit]
+\9이 G.E.M.은 해당 무기 종류에 사용할 수 없습니다.
+[end]
+//------------------------------------------------------------------------------
+// ITEM TYPES
+item_type_armor = 장갑
+item_type_beam = 무기
+item_type_blaster = 무기
+item_type_bomb = 폭탄
+item_type_cannon = 무기
+item_type_common = 기타 아이템
+item_type_device = 장치
+item_type_equipment = 장비
+item_type_gem = G.E.M.
+item_type_gunbot = 폭탄 / 건봇
+item_type_loadout = 기타 아이템
+item_type_mana_device = 반물질 장치
+item_type_medal = 훈장
+item_type_missile = 미사일
+item_type_rammer = 무기
+//item_type_satelite = Satellite
+item_type_shield = 보호막
+//------------------------------------------------------------------------------
+// WEAPONS
+//spis device
+name_weapon/fireball = 파이어볼
+[text = desc_weapon/fireball]
+시중의 플라스마 포 중에서도 손꼽히는 위력을 자랑합니다. 거대한 생성실에서 엄청난 열과 에너지를 머금은 플라스마 구체를 뿜어냅니다. 불안정한 구체는 이내 여러 개의 불덩이로 흩어집니다.
+[end]
+name_weapon/rammer = 래머
+[text = desc_weapon/rammer]
+적과 직접 맞부딪치는 근접전을 위해 만든 거대한 금속 톱니바퀴입니다. 주로 우주 검투사들에게 납품합니다. 전방을 가리는 방패로 쓰거나 기뢰밭에서 길을 낼 때도 쓸 만합니다.
+[end]
+name_weapon/eball = 일렉트로볼
+[text = desc_weapon/eball]
+나만의 초고출력 발전기를 장만하세요! 적을 들이받을 수도 있고, 기체와 발전기 사이에 강력한 전류도 흘려보냅니다. 그 사이에 걸린 적은 막대한 피해를 입습니다.
+[end]
+name_weapon/candy_gun = 캔디 건 Mk.I
+[text = desc_weapon/candy_gun]
+이런 괴상한 발상이라니! 강력한 공기압으로 콰크시아산 초경도 지팡이 사탕을 쏩니다. 이 외계 사탕은 얼마나 단단한지 두꺼운 금속 장갑도 뚫습니다. 알록달록한 색깔과 당뇨의 힘으로 적을 물리치세요! \n\n \6"이젠 내게도 기관총이 있다. 호! 호! 호!"
+[end]
+name_weapon/shit_gun = 엑스크레멘터 666
+[text = desc_weapon/shit_gun]
+우주 배관공의 삶은 고달픕니다. 배관이 막혀 독성 외계 배설물이 산더미처럼 쌓였다면 바로 이 도구를 쓰세요. 더 좋은 점은 흡입 방향만 뒤집으면 그 방사성 오물을 몽땅 원수에게 돌려줄 수 있다는 겁니다!
+[end]
+name_weapon/belzebub = 벨제붑 박격포
+[text = desc_weapon/belzebub]
+아나키 사의 히트 상품입니다. 이 박격포의 이름은 철저한 파괴의 대명사가 되었습니다. 특수 집속탄이 명중과 동시에 갈라지며 연이어 폭발을 일으킵니다.
+[end]
+name_weapon/blackfist = 블랙피스트
+[text = desc_weapon/blackfist]
+프리코프에서 내놓은 완성도 높은 다연장포입니다. 고속 포탄을 한꺼번에 쏘아 장갑을 으스러뜨립니다. 포탄을 극저온으로 얼려 포의 발열을 줄이고 적 장갑판도 쉽게 깨지게 합니다.
+[end]
+name_weapon/boomerang = 부메랑
+[text = desc_weapon/boomerang]
+강한 자기장 속으로 에너지탄을 연사하는 전자기 장치입니다. 자기장이 궤적을 휘어 탄환을 기체 쪽으로 되돌립니다. 넓은 범위를 휩쓸고 모퉁이 너머의 표적이나 적의 등 뒤까지 노릴 수 있습니다.
+[end]
+//spis device
+name_weapon/cosine = 코사인 모럴
+[text = desc_weapon/cosine]
+강한 자성을 띤 입자를 쏘는 고에너지 방출기입니다. 입자가 자기장의 영향으로 중심 궤도 주위를 진동해 조준은 어렵지만 탄속은 무시무시합니다. 높은 레벨에서 뿜어내는 에너지 파동은 무엇으로도 막을 수 없습니다.
+[end]
+name_weapon/chroniton = 크로니톤 건
+[text = desc_weapon/chroniton]
+크로니톤 설명 작성 예정
+[end]
+name_weapon/clint = 클린트 체인건
+[text = desc_weapon/clint]
+짧은 점사로 탄환을 쏘는 작고 저렴한 기관총입니다.
+[end]
+name_weapon/shogun = 쇼군
+[text = desc_weapon/shogun]
+산탄총을 기체 크기로 키웠다고 생각하면 됩니다. 방아쇠를 한 번 당기면 탄환이 한 무더기 쏟아집니다. 연사 속도는 다소 느리지만 한 발의 위력이 상당하고 발열이 없습니다.
+[end]
+name_weapon/daisy_cutter = 데이지커터
+[text = desc_weapon/daisy_cutter]
+합리적인 가격에 화력도 훌륭합니다. 살인을 취미 삼는 이들이 으레 고르는 무기입니다.
+[end]
+name_weapon/duck_gun = 오리 총
+[text = desc_weapon/duck_gun]
+악명 높은 더켄슈타인 박사의 발명품이 적에게 꽥꽥거리는 죽음을 선사합니다! 함선 크기의 산탄총처럼 묵직한 탄환을 한꺼번에 퍼부으면서도 발열은 거의 없습니다.
+[end]
+name_weapon/cyberia = 사이베리아 냉동포
+[text = desc_weapon/cyberia]
+사이베리아 사의 독자적인 냉동 광선은 발열량이 무려 음수입니다! 다른 장비의 열을 빨아들이고, 명중 시 일정 확률로 얼음 파편을 만듭니다. 파편을 주우면 기체를 더 식힐 수 있습니다.
+[end]
+name_weapon/deflector = 디플렉터 빔
+[text = desc_weapon/deflector]
+디플렉터 설명 작성 예정
+[end]
+name_weapon/flamethrower = 화염방사기
+[text = desc_weapon/flamethrower]
+적을 바비큐로 만드는 잔혹한 무기입니다. 독성 인화물질을 싣고 다니는 부담에 짧은 사거리와 엄청난 발열까지 감수할 조종사라면 압도적인 화력과 노릇노릇 구워지는 적의 비명을 만끽할 수 있습니다.
+[end]
+name_weapon/hexagun = 헥사건
+[text = desc_weapon/hexagun]
+육각 격자 생성기의 원래 용도는 온 가족이 즐기는 턴제 전략 게임이었습니다. 인간 체스처럼 사람이 직접 말이 되는 놀이였죠. 안타깝게도 첫 시험에서 참가한 가족들이 모조리 증발했습니다. 개발자는 이걸 무기로 팔아 조만장자가 됐습니다.
+[end]
+name_weapon/hydra = 히드라
+[text = desc_weapon/hydra]
+얼마 전 해적들이 군수 창고를 털다가 우연히 손에 넣은 비밀 병기의 시제품입니다. 정교한 장치가 최대 일곱 문의 회전포에 끝없이 탄환을 공급합니다. 그 결과는 한순간도 끊기지 않는 죽음의 탄막입니다.
+[end]
+name_weapon/superstar = J. C. 슈퍼스타
+[text = desc_weapon/superstar]
+2660년, 제정신이 아니었던 DJ 온두라스가 만든 무기입니다. 그는 우주 곳곳의 복고 클럽에서 춤추는 사람들을 모조리 없애려고 자기 디스코장의 조명으로 이 총을 만들었습니다. 그러다 제156회 범은하 엘비스 모창 가수 모임에서 기타 세례를 받고 생을 마감했습니다.
+[end]
+name_weapon/kaiser_franz = 카이저 프란츠
+[text = desc_weapon/kaiser_franz]
+대형 침공 전함용으로 설계된 거포지만, 화력에 사로잡힌 조종사들은 전투기에도 이걸 얹습니다. 카이저는 무겁고 연사 속도도 느리지만 압도적인 위력에 발열까지 극히 적습니다.
+[end]
+name_weapon/kaiser_leopold = 카이저 레오폴트
+[text = desc_weapon/kaiser_leopold]
+그 유명한 카이저 중포 시리즈를 한층 더 키웠습니다. 거대한 포탄이 표적에 치명적인 피해를 줍니다. 카이저는 무겁고 연사 속도도 느리지만 압도적인 위력에 발열까지 극히 적습니다.
+[end]
+name_weapon/krakator = 크라카토르
+[text = desc_weapon/krakator]
+파괴력이 엄청난 산탄포입니다. 복합탄은 수명이 짧습니다. 적에게 바로 맞으면 막대한 피해를 주고, 빗나가도 공중에서 자탄으로 흩어져 범위 안의 표적을 더욱 거세게 덮칩니다.
+[end]
+name_weapon/la_fontaine = 라 퐁텐
+[text = desc_weapon/la_fontaine]
+절대영도로 얼린 수소로 만든 작은 플라스마 구체를 발사하는 싸구려 '장난감 총'입니다. 위력은 약하지만 지갑이 얇은 조종사에게는 아쉬운 대로 화력을 보태 줍니다.
+[end]
+name_weapon/magnavolt = 마그나볼트
+[text = desc_weapon/magnavolt]
+강력한 번개 발생기입니다. 한 번의 방전만으로도 근처에 다른 표적이 있으면 그쪽으로 번개가 다시 튑니다. 덕분에 몰려다니는 적에게 특히 효과적입니다. 흠이라면 배터리가 꽤 빨리 바닥난다는 정도죠.
+[end]
+name_weapon/manic = 매닉 마이너
+[text = desc_weapon/manic]
+너즐 상회의 채굴 장비를 무기로 개조했습니다. 원래 소행성 덩어리를 떼어내던 강력한 펄스는 우주선을 해체하는 데도 제격입니다. 레벨이 높아지면 강화된 펄스가 여러 갈래로 나뉩니다. 그다지 안전한 개조는 아닙니다.
+[end]
+name_weapon/medusa = M-13 메두사
+[text = desc_weapon/medusa]
+M-13은 쿼크 인더스트리의 함선 추적 무기 시리즈 최신작입니다. 특수하게 대전된 고에너지 입자를 발사하면 가장 가까운 표적을 알아서 추적해 파괴합니다.
+[end]
+name_weapon/tbone = 티본 스플릿건
+[text = desc_weapon/tbone]
+몰려오는 적을 상대하기 위해 개발한 무기입니다. 길쭉한 탄환은 사실 입자 발생기로, 잠시 뒤 폭발하면서 서로 반대 방향으로 강력한 에너지파 두 줄기를 뿜어냅니다. 적 무리 한복판에 쏘거나 엄폐물 뒤의 표적을 노릴 때 좋습니다.
+[end]
+name_weapon/start = P-1 콩알포
+[text = desc_weapon/start]
+온 우주에서 가장 싸고 쉽게 구할 수 있는 기본형 소형포입니다. 취미로 현상금을 노리는 사냥꾼부터 해적 지망생, 주말 용병까지 두루 애용합니다.
+[end]
+name_weapon/pink_panther = 핑크 팬서
+[text = desc_weapon/pink_panther]
+정교한 회전 관절에 포신을 달아 방향을 돌려 가며 기체 전방에 넓고 촘촘한 탄막을 칩니다. 일일이 조준하기 귀찮은 사람에게는 더없이 귀한 무기입니다.
+[end]
+name_weapon/ringball = 링볼 캐터펄트
+[text = desc_weapon/ringball]
+강력한 자기장을 뿜는 고폭 금속 구체를 줄줄이 쏘아 냅니다. 자기장이 궤도를 휘게 해 탄환이 고리를 그리며 나선형으로 날아갑니다. 몇 초만 계속 쏘면 치명적인 쇳덩이가 기체 앞을 빈틈없이 채웁니다.
+[end]
+name_weapon/scorpio = 스콜피오 Mk.II
+[text = desc_weapon/scorpio]
+전하를 띤 플라스마 구체를 쏘는 개량형 플라스마 포입니다. 탄이 불안정해 사거리는 짧지만 위력이 상당해 그 약점을 만회합니다.
+[end]
+name_weapon/side_arm = 사이드 암
+[text = desc_weapon/side_arm]
+넓은 구역을 엄호하고 적의 측면 접근을 막는 전투기용 레이저 무기입니다. V자 사격 덕분에 적의 사선으로 직접 뛰어들지 않고도 공격할 수 있습니다.
+[end]
+name_weapon/skywalker = 스카이워커 HG
+[text = desc_weapon/skywalker]
+루카스코프는 혜성처럼 등장했다가 그만큼 빨리 사라진 총기 회사입니다. 초고속 탄환을 쏘는 '하이퍼건' 아홉 종을 선보였지만 명성을 얻고 성공한 건 첫 세 모델뿐이었습니다. 나머지는 쓰레기였죠. 그중에서도 빠르고 강력한 플라스마탄을 쏘는 스카이워커의 인기가 가장 높습니다.
+[end]
+name_weapon/smart_gun = 스마트 건
+[text = desc_weapon/smart_gun]
+자체 인공지능을 갖춘 무기는 드물지만 시장에서 높은 평가를 받습니다. 첨단 탄약과 기체의 추적 장치를 결합해 일반 탄환까지 유도탄으로 바꿉니다. 어디로 도망치든 총알이 쫓아온다니, 악당에게는 오싹한 일이겠죠.
+[end]
+name_weapon/sun_ray = 선테크 선레이
+[text = desc_weapon/sun_ray]
+파괴력이 무시무시한 살상 병기입니다. 선테크는 원래 인공 태양 건설을 맡던 업체였는데 나중에는 이 기술을 무기 산업에까지 들여왔습니다. 포 안에 헬륨 핵융합 반응을 가두어 어마어마한 에너지를 만들어 냅니다.
+[end]
+name_weapon/super_tornado = 슈퍼 토네이도
+[text = desc_weapon/super_tornado]
+토네이도 레일건의 성능을 끌어올린 고급형입니다. 탄약 대신 금속 잔해를 모아 자기력으로 가속합니다. 탄약을 보충할 필요 없이 시뻘겋게 달군 쇳조각을 쉼 없이 퍼붓습니다.
+[end]
+name_weapon/superkiller = 슈퍼킬러
+[text = desc_weapon/superkiller]
+어느 전장에서든 요긴한 표준 중급 회전포입니다. 구조가 간단하고 빠르며, 작동이 확실한 데다 사격 중 발열도 거의 없습니다.
+[end]
+name_weapon/terawarp_laser = 테라워프 레이저
+[text = desc_weapon/terawarp_laser]
+테라워프 레이저 설명 작성 예정
+[end]
+name_weapon/terrion = 테리온 방출기
+[text = desc_weapon/terrion]
+테리온 설명 작성 예정
+[end]
+name_weapon/tesla = 테슬라 데버스테이터
+[text = desc_weapon/tesla]
+높은 전하를 띤 에너지 줄기를 방출합니다. 강한 전자기장이 탄도를 긴 물결 모양으로 휘게 해 조준은 다소 어렵지만 위력은 굉장합니다. 발열이 심해 고성능 냉각 장치가 없는 기체에는 어울리지 않습니다.
+[end]
+name_weapon/tornado = 토네이도 레일건
+[text = desc_weapon/tornado]
+프리코프와 아나키 사가 손잡고 만든 별난 무기입니다. 탄약 없이 기체 주변의 잔해를 끌어다가 바로 장전합니다. 자성을 띤 포신을 차례로 통과한 고철 조각이 끊임없이 쏟아집니다.
+[end]
+name_weapon/van_buuren = 반 뷰런 레이저
+[text = desc_weapon/van_buuren]
+유명한 종말 예언자이자 다크 이퀴녹스 교단의 지도자인 엘론 반 뷰런이 발명한 강력한 광선 무기입니다. 전자 음악과 최면에 취한 신도 전원을 집회 현장에서 증발시키려고 만든 물건이죠. 나중에 잿더미 속에서 발견되어 암시장에 흘러들었습니다.
+[end]
+name_weapon/viper = 바이퍼 건
+[text = desc_weapon/viper]
+탄환을 조금씩 벌어지는 방향으로 발사하는 경기관총입니다. 작고 빠른 표적을 사냥하거나 몰려드는 적에게 탄환을 퍼붓기에 좋습니다.
+[end]
+name_weapon/vulcan = 벌컨 DZN
+[text = desc_weapon/vulcan]
+벌컨 분해포는 은하에서 손꼽히는 중무장입니다. 광선이 닿은 곳의 에너지를 아원자 수준에서 끌어올려 아무리 단단한 물질도 안쪽부터 분해합니다. 입자가 붕괴하며 남긴 부산물은 대개 독성이 강합니다!
+[end]
+name_weapon/toxican = 톡시칸 캐논
+[text = desc_weapon/toxican]
+특수 방사선을 쏘아 표적을 부식시키는 실험 무기입니다. 눈에 보이는 탄환은 없고 투명한 에너지 광선만 나갑니다. 효과는 확실히 눈에 보입니다. 광선에 맞은 표적이 바로 녹기 시작하거든요.
+[end]
+name_weapon/vx_laser = VX 마스터 블래스터
+[text = desc_weapon/vx_laser]
+시중에 나온 에너지 무기 중에서도 최고로 꼽힙니다. 비밀 해적 조직 '프라이드 브레인즈'가 알려진 우주에서 가장 큰 상선까지 습격하려고 개발했습니다. 버튼 하나만 누르면 어떤 표적도 증발하지만 발열 또한 상당합니다.
+[end]
+name_weapon/vx_quattro = VX 콰트로
+[text = desc_weapon/vx_quattro]
+유명한 VX 레이저의 개량형으로, 파괴 광선 발생기 네 대를 무기 하나에 담았습니다! 최상급 냉각 장치를 갖춘 기체라면 압도적인 위력을 누릴 수 있습니다. 그렇지 않다면 과열된 조종석에서 통구이가 되는 불편을 각오하세요.
+[end]
+name_weapon/x_ray = 엑스레이 디스럽터
+[text = desc_weapon/x_ray]
+이 광선포 한 대면 전장 전체를 엄호할 수 있습니다. 한 점에 화력을 모으지 않고 뚜렷한 X자 모양으로 사방에 에너지를 발사합니다. 맷집 좋은 적 하나보다는 약한 적 여럿을 상대할 때 더 빛을 발합니다.
+[end]
+name_weapon/xetec = 제텍 문건
+[text = desc_weapon/xetec]
+제텍 사가 선보이는 블래스터로 화력과 탄속이 모두 뛰어납니다. 경쟁 제품보다 사거리가 짧다는 게 유일한 단점입니다. 그래도 위력이 좋고 다루기가 쉬워 인기가 높습니다.
+[end]
+name_weapon/zombie_blues = 좀비 블루스
+[text = desc_weapon/zombie_blues]
+외계의 독특한 초능력 기술로 만든 총입니다. 발생기에서 어느 정도 지능을 갖춘 파괴적인 존재들을 만들어 근처 적을 공격하게 합니다. 방출 에너지의 부작용으로 끔찍한 환각을 볼 수 있습니다.
+[end]
+//------------------------------------------------------------------------------
+// MISSILES
+name_missile/banjo = 밴조
+[text = desc_missile/banjo]
+대형 밴조 미사일에는 파괴력이 무시무시한 자탄이 들어 있습니다. 명중하면 자탄이 한 무더기 튀어나와 적의 머리 위로 폭발을 쏟아붓습니다.
+[end]
+name_missile/baracuda = 바라쿠다
+[text = desc_missile/baracuda]
+느리지만 강력한 유도 미사일입니다. 기체 위아래로 한 쌍씩 발사합니다. 시중의 가벼운 경쟁 제품보다 둔하지만 한 방의 위력은 훨씬 큽니다.
+[end]
+name_missile/comet = 코멧
+[text = desc_missile/comet]
+작고 날렵한 미사일이 곡선을 그리며 날아가므로 적의 사선 밖에서도 포격할 수 있습니다.
+[end]
+name_missile/flea = 벼룩 서커스
+[text = desc_missile/flea]
+기체 옆으로 떨어져 나온 뒤 뒤늦게 점화되는 고전적인 미사일입니다. 기체에서 떨어진 곳에서부터 날아가므로 전장의 더 넓은 범위를 덮을 수 있습니다.
+[end]
+name_missile/hailstorm = 헤일스톰
+[text = desc_missile/hailstorm]
+마이크로 블래스터를 탑재한 실험용 유도 로켓입니다. 적을 추적하면서 비행 중에도 사격합니다.
+[end]
+name_missile/helix = 헬릭스
+[text = desc_missile/helix]
+폭발력이 대단한 중량급 미사일입니다. 기체 앞에서 나선을 그리며 적을 혼란에 빠뜨리고, 최후의 죽음의 춤에 끌어들입니다.
+[end]
+name_missile/homing = 유도 미사일
+[text = desc_missile/homing]
+레이저 유도 미사일은 믿음직한 보조 무기입니다. 속도와 위력이 적당하고 표적을 스스로 추적해 일단 쏘고 나면 신경 쓸 필요가 없습니다. 골라서 후회할 일은 없겠죠.
+[end]
+name_missile/incubus = 인큐버스
+[text = desc_missile/incubus]
+빠르게 연사하는 고속 무유도 미사일입니다. 특수 발사통에서 작은 미사일이 순식간에 수백 발씩 튀어나옵니다. 한 발의 위력은 약해도 그 숫자가 이를 메우고도 남습니다.
+[end]
+name_missile/mamba = 레드 맘바
+[text = desc_missile/mamba]
+기초적인 유도 기능을 갖춘 기묘한 실험용 미사일입니다. 유도 장치에 진짜 뱀의 뇌를 씁니다. 궤도가 종잡을 수 없고 연사 속도가 높아 약한 적이 떼로 몰려들 때 제법 쓸 만합니다.
+[end]
+name_missile/nova = 노바
+[text = desc_missile/nova]
+노바 미사일에 든 물질은 잠시 비행하면 저절로 불이 붙습니다. 에너지와 화염이 수평으로 길게 뻗어 큰 피해를 줍니다.
+[end]
+name_missile/phoenix = 피닉스
+[text = desc_missile/phoenix]
+독특한 공대지 미사일입니다. 발사 직후 특유의 굽은 궤적으로 지상을 향해 곤두박질칩니다. 지상의 적과 건물에 매우 효과적입니다.
+[end]
+name_missile/raptor = \6랩터
+[text = desc_missile/raptor]
+설명 작성 예정
+[end]
+name_missile/rodeo = 로데오
+[text = desc_missile/rodeo]
+기체의 방어를 보강하는 미사일입니다. 발사된 지점을 중심으로 빠르게 돌면서 겁 없이 가까이 다가오는 적 전투기를 격추합니다.
+[end]
+name_missile/swarm = 스웜
+[text = desc_missile/swarm]
+특수 마이크로봇 방출기로 적을 찾아 파괴하는 무기입니다. 곤충을 닮은 마이크로봇 미사일 수천 기를 그 자리에서 조립합니다. 이 작은 로봇들이 주변의 적을 찾아다니며 침으로 폭발성 물질과 부식성 물질을 듬뿍 주입합니다.
+[end]
+name_missile/tigerfun = 타이거펀
+[text = desc_missile/tigerfun]
+교란장 발생기를 탄두에 담은 첨단 미사일입니다. 잠시 뒤 스스로 폭발해 넓은 범위에 교란 에너지를 퍼뜨립니다. 적에게 피해를 주는 동시에 적 탄환까지 증발시킵니다.
+[end]
+name_missile/trident = 트라이던트
+[text = desc_missile/trident]
+위력도 성능도 뛰어난 보조 무기입니다. 기체 위아래로 로켓을 세 발씩 묶어 쏩니다. 바닥이나 천장의 표적을 포격하기 좋고, 적의 사선에서 벗어나 공격하기에도 편리합니다.
+[end]
+name_missile/yolka = Y-24 욜카 미사일
+[text = desc_missile/yolka]
+전설의 무기 디자이너 롭 보스가 만든, 로켓을 달고 날아가는 행복한 나무들을 보세요. 적에게도 분명 연말 분위기를 선사할 겁니다. \n\n \6"몰살이 어디 있나요. 그저 행복한 우연만 있을 뿐이죠."
+[end]
+//------------------------------------------------------------------------------
+// BOMBS
+//------------------------------------------------------------------------------
+name_bomb/acid_cloud = 산성 구름
+[text = desc_bomb/acid_cloud]
+어떤 장갑판도 뚫고 들어가는 강력한 부식성 물질을 담은 위험한 폭탄입니다. 일정 시간이 지나면 공중에서 터져 한동안 제자리에 머무는 화학 구름을 만듭니다. 운 나쁘게 그 아래로 지나가는 적에게 산성비가 쏟아집니다.
+[end]
+name_bomb/acid_storm = 산성 폭풍
+[text = desc_bomb/acid_storm]
+산성 구름의 개량형으로, 더 강한 부식성 물질을 담았습니다. 장갑판을 녹이는 산성 구름에 더해 구름 속 반응으로 생긴 대전 입자가 거센 방전까지 일으킵니다.
+[end]
+name_bomb/start = B-1 폭탄
+[text = desc_bomb/start]
+B-1은 시중에서 가장 싸고 약한 폭탄입니다. 새 전투기를 사면 보통 입문자 꾸러미에 덤으로 넣어 줍니다.
+[end]
+name_bomb/baker = 베이커
+[text = desc_bomb/baker]
+특허받은 독특한 탄두 덕분에 명중 지점에서 고온 플라스마 구체 여럿이 튀어나와 주변까지 불바다로 만듭니다. 바비큐에는 이만한 게 없죠!
+[end]
+name_bomb/banshee = \6밴시
+[text = desc_bomb/banshee]
+밴시 설명 작성 예정
+[end]
+name_bomb/friday = 블랙 프라이데이
+[text = desc_bomb/friday]
+독특한 구조 덕분에 한 방향으로 강한 폭발을 집중시킵니다. 구조물 여러 층을 쉽게 관통해 건물을 부수는 데 제격입니다. 병력이나 차량을 상대로는 효과가 떨어집니다.
+[end]
+name_bomb/cauldron = 콜드런
+[text = desc_bomb/cauldron]
+내부의 특수 고에너지 폭약이 닿은 표면을 따라 거대한 \0충격파\2를 일으킵니다. 보병은 물론 트럭, 탱크, 보행 병기 같은 지상 표적에 특히 효과적입니다.
+[end]
+name_bomb/disco = 디스코텍 3000
+[text = desc_bomb/disco]
+촘촘히 담은 작은 폭탄을 대량으로 투하해 지상 표적을 쉼 없이 두들깁니다. 정밀 조준에 신경 쓰지 않고 일대를 융단 폭격하기 좋습니다.
+[end]
+name_bomb/dragonball = 드래곤볼
+[text = desc_bomb/dragonball]
+이 기발한 파괴 병기는 강력한 발열기와 추적 장치가 든 거대하고 튼튼한 구체를 투하합니다. 구체는 기체를 쫓아 지면을 구르며, 엄청난 무게와 뜨거운 열로 경로상의 모든 것을 짓밟고 태웁니다.
+[end]
